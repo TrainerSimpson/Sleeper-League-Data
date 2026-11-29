@@ -17051,7 +17051,7 @@
       "type": "snake"
     }
   ],
-  "generated_at": "2026-11-29T02:09:44.641034+00:00",
+  "generated_at": "2026-11-29T10:31:18.476719+00:00",
   "league": {
     "avatar": "7c15319eacc56bfdeb741f4b006ca693",
     "bracket_id": null,
@@ -26118,7 +26118,7 @@
           "12494",
           "3172",
           "6782",
-          "2036",
+          "2311",
           "6217",
           "5843",
           "6949",
@@ -47443,7 +47443,7 @@
         "12494",
         "3172",
         "6782",
-        "2036",
+        "2311",
         "6217",
         "5843",
         "6949",
@@ -53683,8 +53683,8 @@
           "total": 1710.0
         },
         "win_now": {
-          "average": 72.5,
-          "bench_value": 1626.7,
+          "average": 72.6,
+          "bench_value": 1623.7,
           "filled": 24,
           "metric": "contender",
           "required": 24,
@@ -53753,10 +53753,10 @@
               "slot": "DL"
             },
             {
-              "full_name": "Jordan Davis",
-              "player_id": "8269",
+              "full_name": "Leonard Williams",
+              "player_id": "2311",
               "position": "DL",
-              "score": 57.5,
+              "score": 60.5,
               "slot": "DL"
             },
             {
@@ -53858,7 +53858,7 @@
               "slot": "IDP_FLEX"
             }
           ],
-          "total": 1738.8
+          "total": 1741.8
         }
       },
       "positions": {
@@ -53869,15 +53869,15 @@
           "rebuild_top": 297.3
         },
         "DL": {
-          "contender_top": 238.7,
+          "contender_top": 254.0,
           "count": 8,
-          "market": 341.6,
+          "market": 361.6,
           "rebuild_top": 225.7
         },
         "LB": {
           "contender_top": 276.0,
           "count": 10,
-          "market": 480.0,
+          "market": 460.0,
           "rebuild_top": 229.0
         },
         "QB": {
@@ -53909,10 +53909,10 @@
       "roster_id": 12,
       "scores": {
         "future": 71.2,
-        "liquidity": 65.8,
+        "liquidity": 65.7,
         "market_total": 3257.5,
-        "risk": 37.8,
-        "win_now": 72.5
+        "risk": 37.7,
+        "win_now": 72.6
       },
       "team_name": "The Infinite Rebuild",
       "window": "contender"
@@ -107967,7 +107967,7 @@
           "injury_notes": null,
           "injury_status": null,
           "is_reserve": false,
-          "is_starter": true,
+          "is_starter": false,
           "is_taxi": false,
           "last_name": "Mack",
           "normalized_position": "LB",
@@ -107978,12 +107978,12 @@
           "status": "Active",
           "team": "LAC",
           "value": {
-            "confidence": 70.0,
-            "contender": 49.5,
+            "confidence": 55.0,
+            "contender": 21.5,
             "liquidity": 45.7,
-            "market": 41.5,
+            "market": 21.5,
             "player_id": "2036",
-            "rebuild": 23.5,
+            "rebuild": 3.5,
             "risk": 78.0,
             "source": "heuristic-v0.2"
           },
@@ -108744,7 +108744,7 @@
           "injury_notes": null,
           "injury_status": null,
           "is_reserve": false,
-          "is_starter": false,
+          "is_starter": true,
           "is_taxi": false,
           "last_name": "Williams",
           "normalized_position": "DL",
@@ -108755,12 +108755,12 @@
           "status": "Active",
           "team": "SEA",
           "value": {
-            "confidence": 55.0,
-            "contender": 32.5,
+            "confidence": 70.0,
+            "contender": 60.5,
             "liquidity": 42.8,
-            "market": 32.5,
+            "market": 52.5,
             "player_id": "2311",
-            "rebuild": 17.5,
+            "rebuild": 37.5,
             "risk": 54.0,
             "source": "heuristic-v0.2"
           },
@@ -109476,6 +109476,43 @@
           },
           {
             "active": true,
+            "age": 32,
+            "age_bucket": "veteran",
+            "depth_chart_order": 1,
+            "depth_chart_position": "LDE",
+            "fantasy_positions": [
+              "DL"
+            ],
+            "first_name": "Leonard",
+            "full_name": "Leonard Williams",
+            "injury_body_part": null,
+            "injury_notes": null,
+            "injury_status": null,
+            "is_reserve": false,
+            "is_starter": true,
+            "is_taxi": false,
+            "last_name": "Williams",
+            "normalized_position": "DL",
+            "number": 99,
+            "player_id": "2311",
+            "position": "DE",
+            "search_full_name": "leonardwilliams",
+            "status": "Active",
+            "team": "SEA",
+            "value": {
+              "confidence": 70.0,
+              "contender": 60.5,
+              "liquidity": 42.8,
+              "market": 52.5,
+              "player_id": "2311",
+              "rebuild": 37.5,
+              "risk": 54.0,
+              "source": "heuristic-v0.2"
+            },
+            "years_exp": 11
+          },
+          {
+            "active": true,
             "age": 22,
             "age_bucket": "young",
             "depth_chart_order": 2,
@@ -109621,43 +109658,6 @@
               "source": "heuristic-v0.2"
             },
             "years_exp": 10
-          },
-          {
-            "active": true,
-            "age": 32,
-            "age_bucket": "veteran",
-            "depth_chart_order": 1,
-            "depth_chart_position": "LDE",
-            "fantasy_positions": [
-              "DL"
-            ],
-            "first_name": "Leonard",
-            "full_name": "Leonard Williams",
-            "injury_body_part": null,
-            "injury_notes": null,
-            "injury_status": null,
-            "is_reserve": false,
-            "is_starter": false,
-            "is_taxi": false,
-            "last_name": "Williams",
-            "normalized_position": "DL",
-            "number": 99,
-            "player_id": "2311",
-            "position": "DE",
-            "search_full_name": "leonardwilliams",
-            "status": "Active",
-            "team": "SEA",
-            "value": {
-              "confidence": 55.0,
-              "contender": 32.5,
-              "liquidity": 42.8,
-              "market": 32.5,
-              "player_id": "2311",
-              "rebuild": 17.5,
-              "risk": 54.0,
-              "source": "heuristic-v0.2"
-            },
-            "years_exp": 11
           },
           {
             "active": true,
@@ -109922,44 +109922,6 @@
           },
           {
             "active": true,
-            "age": 35,
-            "age_bucket": "veteran",
-            "depth_chart_order": 1,
-            "depth_chart_position": "ROLB",
-            "fantasy_positions": [
-              "DL",
-              "LB"
-            ],
-            "first_name": "Khalil",
-            "full_name": "Khalil Mack",
-            "injury_body_part": null,
-            "injury_notes": null,
-            "injury_status": null,
-            "is_reserve": false,
-            "is_starter": true,
-            "is_taxi": false,
-            "last_name": "Mack",
-            "normalized_position": "LB",
-            "number": 52,
-            "player_id": "2036",
-            "position": "LB",
-            "search_full_name": "khalilmack",
-            "status": "Active",
-            "team": "LAC",
-            "value": {
-              "confidence": 70.0,
-              "contender": 49.5,
-              "liquidity": 45.7,
-              "market": 41.5,
-              "player_id": "2036",
-              "rebuild": 23.5,
-              "risk": 78.0,
-              "source": "heuristic-v0.2"
-            },
-            "years_exp": 12
-          },
-          {
-            "active": true,
             "age": 28,
             "age_bucket": "prime",
             "depth_chart_order": 1,
@@ -110068,6 +110030,44 @@
               "source": "heuristic-v0.2"
             },
             "years_exp": 7
+          },
+          {
+            "active": true,
+            "age": 35,
+            "age_bucket": "veteran",
+            "depth_chart_order": 1,
+            "depth_chart_position": "ROLB",
+            "fantasy_positions": [
+              "DL",
+              "LB"
+            ],
+            "first_name": "Khalil",
+            "full_name": "Khalil Mack",
+            "injury_body_part": null,
+            "injury_notes": null,
+            "injury_status": null,
+            "is_reserve": false,
+            "is_starter": false,
+            "is_taxi": false,
+            "last_name": "Mack",
+            "normalized_position": "LB",
+            "number": 52,
+            "player_id": "2036",
+            "position": "LB",
+            "search_full_name": "khalilmack",
+            "status": "Active",
+            "team": "LAC",
+            "value": {
+              "confidence": 55.0,
+              "contender": 21.5,
+              "liquidity": 45.7,
+              "market": 21.5,
+              "player_id": "2036",
+              "rebuild": 3.5,
+              "risk": 78.0,
+              "source": "heuristic-v0.2"
+            },
+            "years_exp": 12
           }
         ],
         "QB": [
@@ -111378,7 +111378,7 @@
         "12494",
         "3172",
         "6782",
-        "2036",
+        "2311",
         "6217",
         "5843",
         "6949",
@@ -111627,12 +111627,38 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Ostalb Highlanders",
+      "buyer_roster_id": 7,
+      "contender_value": 60.5,
+      "estimated_fit_score": 75.1,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "T’s Golden Browns",
       "buyer_roster_id": 1,
       "contender_value": 60.5,
       "estimated_fit_score": 74.8,
       "player_id": "3172",
       "player_name": "DeForest Buckner",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
+      "buyer_name": "T’s Golden Browns",
+      "buyer_roster_id": 1,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.8,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
       "position": "DL",
       "reason": "Targets a weak DL group and may fit seller window 'contender'.",
       "rebuild_value": 37.5,
@@ -111705,6 +111731,19 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Springfield Wildcats",
+      "buyer_roster_id": 3,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.7,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Bills Mafia",
       "buyer_roster_id": 5,
       "contender_value": 58.5,
@@ -111770,12 +111809,38 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Hast'e Scheiße am Fuß...",
+      "buyer_roster_id": 10,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.3,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Eggs of Desperation",
       "buyer_roster_id": 11,
       "contender_value": 60.5,
       "estimated_fit_score": 74.3,
       "player_id": "3172",
       "player_name": "DeForest Buckner",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
+      "buyer_name": "Eggs of Desperation",
+      "buyer_roster_id": 11,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.3,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
       "position": "DL",
       "reason": "Targets a weak DL group and may fit seller window 'contender'.",
       "rebuild_value": 37.5,
@@ -111796,6 +111861,19 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Lokomotive Bodensee",
+      "buyer_roster_id": 2,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.0,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Dirty's Devils",
       "buyer_roster_id": 4,
       "contender_value": 58.5,
@@ -111861,6 +111939,19 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Dirty's Devils",
+      "buyer_roster_id": 4,
+      "contender_value": 60.5,
+      "estimated_fit_score": 73.7,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Ostalb Highlanders",
       "buyer_roster_id": 7,
       "contender_value": 68.5,
@@ -112613,97 +112704,6 @@
       "rebuild_value": 47.5,
       "seller_name": "Eggs of Desperation",
       "seller_roster_id": 11
-    },
-    {
-      "buyer_name": "Ostalb Highlanders",
-      "buyer_roster_id": 7,
-      "contender_value": 55.0,
-      "estimated_fit_score": 67.3,
-      "player_id": "5022",
-      "player_name": "Dallas Goedert",
-      "position": "TE",
-      "reason": "Targets a weak TE group and may fit seller window 'contender'.",
-      "rebuild_value": 38.5,
-      "seller_name": "The Infinite Rebuild",
-      "seller_roster_id": 12
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 59.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "4963",
-      "player_name": "Minkah Fitzpatrick",
-      "position": "DB",
-      "reason": "Targets a weak DB group and may fit seller window 'contender'.",
-      "rebuild_value": 42.5,
-      "seller_name": "Lokomotive Bodensee",
-      "seller_roster_id": 2
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 71.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "5001",
-      "player_name": "Dalton Schultz",
-      "position": "TE",
-      "reason": "Targets a weak TE group and may fit seller window 'contender'.",
-      "rebuild_value": 54.5,
-      "seller_name": "Springfield Wildcats",
-      "seller_roster_id": 3
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 59.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "4081",
-      "player_name": "Budda Baker",
-      "position": "DB",
-      "reason": "Targets a weak DB group and may fit seller window 'contender'.",
-      "rebuild_value": 42.5,
-      "seller_name": "Ostalb Highlanders",
-      "seller_roster_id": 7
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 59.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "5372",
-      "player_name": "D.J. Reed",
-      "position": "DB",
-      "reason": "Targets a weak DB group and may fit seller window 'contender'.",
-      "rebuild_value": 42.5,
-      "seller_name": "Big Black Blocks",
-      "seller_roster_id": 8
-    },
-    {
-      "buyer_name": "Hast'e Scheiße am Fuß...",
-      "buyer_roster_id": 10,
-      "contender_value": 66.5,
-      "estimated_fit_score": 67.1,
-      "player_id": "3973",
-      "player_name": "Myles Garrett",
-      "position": "DL",
-      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
-      "rebuild_value": 49.5,
-      "seller_name": "Springfield Wildcats",
-      "seller_roster_id": 3
-    },
-    {
-      "buyer_name": "Eggs of Desperation",
-      "buyer_roster_id": 11,
-      "contender_value": 71.5,
-      "estimated_fit_score": 67.1,
-      "player_id": "5001",
-      "player_name": "Dalton Schultz",
-      "position": "TE",
-      "reason": "Targets a weak TE group and may fit seller window 'contender'.",
-      "rebuild_value": 54.5,
-      "seller_name": "Springfield Wildcats",
-      "seller_roster_id": 3
     }
   ],
   "trade_targets": [
@@ -112929,12 +112929,38 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Ostalb Highlanders",
+      "buyer_roster_id": 7,
+      "contender_value": 60.5,
+      "estimated_fit_score": 75.1,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "T’s Golden Browns",
       "buyer_roster_id": 1,
       "contender_value": 60.5,
       "estimated_fit_score": 74.8,
       "player_id": "3172",
       "player_name": "DeForest Buckner",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
+      "buyer_name": "T’s Golden Browns",
+      "buyer_roster_id": 1,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.8,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
       "position": "DL",
       "reason": "Targets a weak DL group and may fit seller window 'contender'.",
       "rebuild_value": 37.5,
@@ -113007,6 +113033,19 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Springfield Wildcats",
+      "buyer_roster_id": 3,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.7,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Bills Mafia",
       "buyer_roster_id": 5,
       "contender_value": 58.5,
@@ -113072,12 +113111,38 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Hast'e Scheiße am Fuß...",
+      "buyer_roster_id": 10,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.3,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Eggs of Desperation",
       "buyer_roster_id": 11,
       "contender_value": 60.5,
       "estimated_fit_score": 74.3,
       "player_id": "3172",
       "player_name": "DeForest Buckner",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
+      "buyer_name": "Eggs of Desperation",
+      "buyer_roster_id": 11,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.3,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
       "position": "DL",
       "reason": "Targets a weak DL group and may fit seller window 'contender'.",
       "rebuild_value": 37.5,
@@ -113098,6 +113163,19 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Lokomotive Bodensee",
+      "buyer_roster_id": 2,
+      "contender_value": 60.5,
+      "estimated_fit_score": 74.0,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Dirty's Devils",
       "buyer_roster_id": 4,
       "contender_value": 58.5,
@@ -113163,6 +113241,19 @@
       "seller_roster_id": 12
     },
     {
+      "buyer_name": "Dirty's Devils",
+      "buyer_roster_id": 4,
+      "contender_value": 60.5,
+      "estimated_fit_score": 73.7,
+      "player_id": "2311",
+      "player_name": "Leonard Williams",
+      "position": "DL",
+      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
+      "rebuild_value": 37.5,
+      "seller_name": "The Infinite Rebuild",
+      "seller_roster_id": 12
+    },
+    {
       "buyer_name": "Ostalb Highlanders",
       "buyer_roster_id": 7,
       "contender_value": 68.5,
@@ -113915,97 +114006,6 @@
       "rebuild_value": 47.5,
       "seller_name": "Eggs of Desperation",
       "seller_roster_id": 11
-    },
-    {
-      "buyer_name": "Ostalb Highlanders",
-      "buyer_roster_id": 7,
-      "contender_value": 55.0,
-      "estimated_fit_score": 67.3,
-      "player_id": "5022",
-      "player_name": "Dallas Goedert",
-      "position": "TE",
-      "reason": "Targets a weak TE group and may fit seller window 'contender'.",
-      "rebuild_value": 38.5,
-      "seller_name": "The Infinite Rebuild",
-      "seller_roster_id": 12
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 59.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "4963",
-      "player_name": "Minkah Fitzpatrick",
-      "position": "DB",
-      "reason": "Targets a weak DB group and may fit seller window 'contender'.",
-      "rebuild_value": 42.5,
-      "seller_name": "Lokomotive Bodensee",
-      "seller_roster_id": 2
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 71.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "5001",
-      "player_name": "Dalton Schultz",
-      "position": "TE",
-      "reason": "Targets a weak TE group and may fit seller window 'contender'.",
-      "rebuild_value": 54.5,
-      "seller_name": "Springfield Wildcats",
-      "seller_roster_id": 3
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 59.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "4081",
-      "player_name": "Budda Baker",
-      "position": "DB",
-      "reason": "Targets a weak DB group and may fit seller window 'contender'.",
-      "rebuild_value": 42.5,
-      "seller_name": "Ostalb Highlanders",
-      "seller_roster_id": 7
-    },
-    {
-      "buyer_name": "Ravensburger Playmakers",
-      "buyer_roster_id": 9,
-      "contender_value": 59.5,
-      "estimated_fit_score": 67.3,
-      "player_id": "5372",
-      "player_name": "D.J. Reed",
-      "position": "DB",
-      "reason": "Targets a weak DB group and may fit seller window 'contender'.",
-      "rebuild_value": 42.5,
-      "seller_name": "Big Black Blocks",
-      "seller_roster_id": 8
-    },
-    {
-      "buyer_name": "Hast'e Scheiße am Fuß...",
-      "buyer_roster_id": 10,
-      "contender_value": 66.5,
-      "estimated_fit_score": 67.1,
-      "player_id": "3973",
-      "player_name": "Myles Garrett",
-      "position": "DL",
-      "reason": "Targets a weak DL group and may fit seller window 'contender'.",
-      "rebuild_value": 49.5,
-      "seller_name": "Springfield Wildcats",
-      "seller_roster_id": 3
-    },
-    {
-      "buyer_name": "Eggs of Desperation",
-      "buyer_roster_id": 11,
-      "contender_value": 71.5,
-      "estimated_fit_score": 67.1,
-      "player_id": "5001",
-      "player_name": "Dalton Schultz",
-      "position": "TE",
-      "reason": "Targets a weak TE group and may fit seller window 'contender'.",
-      "rebuild_value": 54.5,
-      "seller_name": "Springfield Wildcats",
-      "seller_roster_id": 3
     }
   ],
   "traded_picks": [
