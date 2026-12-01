@@ -17,6 +17,7 @@
       "6888",
       "8162",
       "5816",
+      "11665",
       "13345",
       "12667",
       "12467",
@@ -43,9 +44,9 @@
       "11632",
       "10974",
       "11655",
-      "13414",
       "7677",
       "843",
+      "13417",
       "12522",
       "12585",
       "12504",
@@ -54,7 +55,6 @@
       "12487",
       "12514",
       "12700",
-      "7113",
       "13349",
       "8362",
       "11589",
@@ -68,7 +68,6 @@
       "5870",
       "12593",
       "13418",
-      "5995",
       "10940"
     ],
     "players": [
@@ -441,6 +440,43 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 7
+      },
+      {
+        "active": true,
+        "age": 26,
+        "age_bucket": "prime",
+        "depth_chart_order": 1,
+        "depth_chart_position": "RDE",
+        "fantasy_positions": [
+          "DL"
+        ],
+        "first_name": "Jared",
+        "full_name": "Jared Verse",
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "Verse",
+        "normalized_position": "DL",
+        "number": 8,
+        "player_id": "11665",
+        "position": "DL",
+        "search_full_name": "jaredverse",
+        "status": "Active",
+        "team": "CLE",
+        "value": {
+          "confidence": 55.0,
+          "contender": 56.0,
+          "liquidity": 49.0,
+          "market": 56.0,
+          "player_id": "11665",
+          "rebuild": 59.0,
+          "risk": 24.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 2
       },
       {
         "active": true,
@@ -1407,43 +1443,6 @@
       },
       {
         "active": true,
-        "age": 25,
-        "age_bucket": "prime",
-        "depth_chart_order": 2,
-        "depth_chart_position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "first_name": "Kaelon",
-        "full_name": "Kaelon Black",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": true,
-        "is_taxi": false,
-        "last_name": "Black",
-        "normalized_position": "RB",
-        "number": 26,
-        "player_id": "13414",
-        "position": "RB",
-        "search_full_name": "kaelonblack",
-        "status": "Active",
-        "team": "SF",
-        "value": {
-          "confidence": 70.0,
-          "contender": 72.0,
-          "liquidity": 85.1,
-          "market": 64.0,
-          "player_id": "13414",
-          "rebuild": 70.0,
-          "risk": 40.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 0
-      },
-      {
-        "active": true,
         "age": 28,
         "age_bucket": "prime",
         "depth_chart_order": 1,
@@ -1515,6 +1514,43 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 15
+      },
+      {
+        "active": true,
+        "age": 23,
+        "age_bucket": "young",
+        "depth_chart_order": 11,
+        "depth_chart_position": "SWR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "first_name": "De'Zhaun",
+        "full_name": "De'Zhaun Stribling",
+        "injury_body_part": "Ankle",
+        "injury_notes": "Surgery",
+        "injury_status": "IR",
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "Stribling",
+        "normalized_position": "WR",
+        "number": 7,
+        "player_id": "13417",
+        "position": "WR",
+        "search_full_name": "dezhaunstribling",
+        "status": "Inactive",
+        "team": "SF",
+        "value": {
+          "confidence": 55.0,
+          "contender": 20.9,
+          "liquidity": 92.2,
+          "market": 28.6,
+          "player_id": "13417",
+          "rebuild": 40.6,
+          "risk": 46.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 0
       },
       {
         "active": true,
@@ -1640,7 +1676,7 @@
         "full_name": "Cody Simon",
         "injury_body_part": "Shoulder",
         "injury_notes": null,
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -1654,12 +1690,12 @@
         "team": "ARI",
         "value": {
           "confidence": 55.0,
-          "contender": 45.9,
+          "contender": 37.8,
           "liquidity": 55.1,
-          "market": 47.3,
+          "market": 41.3,
           "player_id": "12648",
-          "rebuild": 56.3,
-          "risk": 28.0,
+          "rebuild": 50.3,
+          "risk": 34.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 1
@@ -1811,44 +1847,6 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 1
-      },
-      {
-        "active": true,
-        "age": 29,
-        "age_bucket": "veteran",
-        "depth_chart_order": 1,
-        "depth_chart_position": "ROLB",
-        "fantasy_positions": [
-          "DL",
-          "LB"
-        ],
-        "first_name": "Alex",
-        "full_name": "Alex Highsmith",
-        "injury_body_part": "Ankle",
-        "injury_notes": null,
-        "injury_status": "Out",
-        "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": false,
-        "last_name": "Highsmith",
-        "normalized_position": "LB",
-        "number": 56,
-        "player_id": "7113",
-        "position": "LB",
-        "search_full_name": "alexhighsmith",
-        "status": "Active",
-        "team": "PIT",
-        "value": {
-          "confidence": 55.0,
-          "contender": 26.0,
-          "liquidity": 49.9,
-          "market": 29.5,
-          "player_id": "7113",
-          "rebuild": 23.5,
-          "risk": 52.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 6
       },
       {
         "active": true,
@@ -2245,7 +2243,7 @@
         "position": "QB",
         "search_full_name": "danieljones",
         "status": "Active",
-        "team": null,
+        "team": "ATL",
         "value": {
           "confidence": 35.0,
           "contender": 67.5,
@@ -2331,43 +2329,6 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
-      },
-      {
-        "active": true,
-        "age": 29,
-        "age_bucket": "veteran",
-        "depth_chart_order": 2,
-        "depth_chart_position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "first_name": "Justice",
-        "full_name": "Justice Hill",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": true,
-        "is_taxi": false,
-        "last_name": "Hill",
-        "normalized_position": "RB",
-        "number": 43,
-        "player_id": "5995",
-        "position": "RB",
-        "search_full_name": "justicehill",
-        "status": "Active",
-        "team": "BAL",
-        "value": {
-          "confidence": 70.0,
-          "contender": 56.5,
-          "liquidity": 80.9,
-          "market": 48.5,
-          "player_id": "5995",
-          "rebuild": 37.5,
-          "risk": 64.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 7
       },
       {
         "active": true,
@@ -2859,6 +2820,43 @@
         },
         {
           "active": true,
+          "age": 26,
+          "age_bucket": "prime",
+          "depth_chart_order": 1,
+          "depth_chart_position": "RDE",
+          "fantasy_positions": [
+            "DL"
+          ],
+          "first_name": "Jared",
+          "full_name": "Jared Verse",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Verse",
+          "normalized_position": "DL",
+          "number": 8,
+          "player_id": "11665",
+          "position": "DL",
+          "search_full_name": "jaredverse",
+          "status": "Active",
+          "team": "CLE",
+          "value": {
+            "confidence": 55.0,
+            "contender": 56.0,
+            "liquidity": 49.0,
+            "market": 56.0,
+            "player_id": "11665",
+            "rebuild": 59.0,
+            "risk": 24.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 2
+        },
+        {
+          "active": true,
           "age": 37,
           "age_bucket": "veteran",
           "depth_chart_order": 1,
@@ -3244,7 +3242,7 @@
           "full_name": "Cody Simon",
           "injury_body_part": "Shoulder",
           "injury_notes": null,
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -3258,12 +3256,12 @@
           "team": "ARI",
           "value": {
             "confidence": 55.0,
-            "contender": 45.9,
+            "contender": 37.8,
             "liquidity": 55.1,
-            "market": 47.3,
+            "market": 41.3,
             "player_id": "12648",
-            "rebuild": 56.3,
-            "risk": 28.0,
+            "rebuild": 50.3,
+            "risk": 34.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 1
@@ -3378,44 +3376,6 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 5
-        },
-        {
-          "active": true,
-          "age": 29,
-          "age_bucket": "veteran",
-          "depth_chart_order": 1,
-          "depth_chart_position": "ROLB",
-          "fantasy_positions": [
-            "DL",
-            "LB"
-          ],
-          "first_name": "Alex",
-          "full_name": "Alex Highsmith",
-          "injury_body_part": "Ankle",
-          "injury_notes": null,
-          "injury_status": "Out",
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": false,
-          "last_name": "Highsmith",
-          "normalized_position": "LB",
-          "number": 56,
-          "player_id": "7113",
-          "position": "LB",
-          "search_full_name": "alexhighsmith",
-          "status": "Active",
-          "team": "PIT",
-          "value": {
-            "confidence": 55.0,
-            "contender": 26.0,
-            "liquidity": 49.9,
-            "market": 29.5,
-            "player_id": "7113",
-            "rebuild": 23.5,
-            "risk": 52.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 6
         },
         {
           "active": true,
@@ -3591,7 +3551,7 @@
           "position": "QB",
           "search_full_name": "danieljones",
           "status": "Active",
-          "team": null,
+          "team": "ATL",
           "value": {
             "confidence": 35.0,
             "contender": 67.5,
@@ -3753,80 +3713,6 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 1
-        },
-        {
-          "active": true,
-          "age": 25,
-          "age_bucket": "prime",
-          "depth_chart_order": 2,
-          "depth_chart_position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "first_name": "Kaelon",
-          "full_name": "Kaelon Black",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": true,
-          "is_taxi": false,
-          "last_name": "Black",
-          "normalized_position": "RB",
-          "number": 26,
-          "player_id": "13414",
-          "position": "RB",
-          "search_full_name": "kaelonblack",
-          "status": "Active",
-          "team": "SF",
-          "value": {
-            "confidence": 70.0,
-            "contender": 72.0,
-            "liquidity": 85.1,
-            "market": 64.0,
-            "player_id": "13414",
-            "rebuild": 70.0,
-            "risk": 40.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 0
-        },
-        {
-          "active": true,
-          "age": 29,
-          "age_bucket": "veteran",
-          "depth_chart_order": 2,
-          "depth_chart_position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "first_name": "Justice",
-          "full_name": "Justice Hill",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": true,
-          "is_taxi": false,
-          "last_name": "Hill",
-          "normalized_position": "RB",
-          "number": 43,
-          "player_id": "5995",
-          "position": "RB",
-          "search_full_name": "justicehill",
-          "status": "Active",
-          "team": "BAL",
-          "value": {
-            "confidence": 70.0,
-            "contender": 56.5,
-            "liquidity": 80.9,
-            "market": 48.5,
-            "player_id": "5995",
-            "rebuild": 37.5,
-            "risk": 64.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 7
         },
         {
           "active": true,
@@ -4539,6 +4425,43 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
+          "depth_chart_order": 11,
+          "depth_chart_position": "SWR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "first_name": "De'Zhaun",
+          "full_name": "De'Zhaun Stribling",
+          "injury_body_part": "Ankle",
+          "injury_notes": "Surgery",
+          "injury_status": "IR",
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Stribling",
+          "normalized_position": "WR",
+          "number": 7,
+          "player_id": "13417",
+          "position": "WR",
+          "search_full_name": "dezhaunstribling",
+          "status": "Inactive",
+          "team": "SF",
+          "value": {
+            "confidence": 55.0,
+            "contender": 20.9,
+            "liquidity": 92.2,
+            "market": 28.6,
+            "player_id": "13417",
+            "rebuild": 40.6,
+            "risk": 46.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 0
+        },
+        {
+          "active": true,
+          "age": 23,
+          "age_bucket": "young",
           "depth_chart_order": 10,
           "depth_chart_position": null,
           "fantasy_positions": [
@@ -4781,7 +4704,7 @@
       "ppts_decimal": 13,
       "ties": 0,
       "total_moves": 0,
-      "waiver_budget_used": 76,
+      "waiver_budget_used": 36,
       "waiver_position": 12,
       "wins": 2
     },
@@ -4793,10 +4716,10 @@
       "12514",
       "13294",
       "13421",
-      "13414",
+      "0",
       "12512",
       "9754",
-      "5995",
+      "0",
       "12522",
       "13363",
       "5816",
@@ -4834,7 +4757,6 @@
       "11566",
       "6056",
       "8168",
-      "11665",
       "7715",
       "10881",
       "4963",
@@ -4861,6 +4783,7 @@
       "7346",
       "10229",
       "7666",
+      "13414",
       "13358",
       "10219",
       "11674",
@@ -4871,11 +4794,11 @@
       "3214",
       "7591",
       "4034",
-      "13417",
       "13393",
       "6882",
       "5346",
       "8135",
+      "7113",
       "9480",
       "12455",
       "8131",
@@ -5035,43 +4958,6 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 4
-      },
-      {
-        "active": true,
-        "age": 26,
-        "age_bucket": "prime",
-        "depth_chart_order": 1,
-        "depth_chart_position": "RDE",
-        "fantasy_positions": [
-          "DL"
-        ],
-        "first_name": "Jared",
-        "full_name": "Jared Verse",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": false,
-        "last_name": "Verse",
-        "normalized_position": "DL",
-        "number": 8,
-        "player_id": "11665",
-        "position": "DL",
-        "search_full_name": "jaredverse",
-        "status": "Active",
-        "team": "CLE",
-        "value": {
-          "confidence": 55.0,
-          "contender": 56.0,
-          "liquidity": 49.0,
-          "market": 56.0,
-          "player_id": "11665",
-          "rebuild": 59.0,
-          "risk": 24.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 2
       },
       {
         "active": true,
@@ -5939,9 +5825,9 @@
         ],
         "first_name": "Christian",
         "full_name": "Christian Rozeboom",
-        "injury_body_part": "Finger",
+        "injury_body_part": null,
         "injury_notes": null,
-        "injury_status": "IR",
+        "injury_status": null,
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -5951,16 +5837,16 @@
         "player_id": "7346",
         "position": "LB",
         "search_full_name": "christianrozeboom",
-        "status": "Inactive",
+        "status": "Active",
         "team": "TB",
         "value": {
           "confidence": 55.0,
-          "contender": 6.8,
+          "contender": 36.5,
           "liquidity": 49.9,
-          "market": 14.5,
+          "market": 36.5,
           "player_id": "7346",
-          "rebuild": 8.5,
-          "risk": 64.0,
+          "rebuild": 30.5,
+          "risk": 42.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 6
@@ -6007,7 +5893,7 @@
         "age": 26,
         "age_bucket": "prime",
         "depth_chart_order": 1,
-        "depth_chart_position": "FS",
+        "depth_chart_position": "SS",
         "fantasy_positions": [
           "DB"
         ],
@@ -6041,18 +5927,55 @@
       },
       {
         "active": true,
+        "age": 25,
+        "age_bucket": "prime",
+        "depth_chart_order": 2,
+        "depth_chart_position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "first_name": "Kaelon",
+        "full_name": "Kaelon Black",
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "Black",
+        "normalized_position": "RB",
+        "number": 26,
+        "player_id": "13414",
+        "position": "RB",
+        "search_full_name": "kaelonblack",
+        "status": "Active",
+        "team": "SF",
+        "value": {
+          "confidence": 55.0,
+          "contender": 44.0,
+          "liquidity": 85.1,
+          "market": 44.0,
+          "player_id": "13414",
+          "rebuild": 50.0,
+          "risk": 40.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 0
+      },
+      {
+        "active": true,
         "age": 22,
         "age_bucket": "young",
-        "depth_chart_order": null,
-        "depth_chart_position": null,
+        "depth_chart_order": 3,
+        "depth_chart_position": "LDE",
         "fantasy_positions": [
           "DL"
         ],
         "first_name": "Anthony",
         "full_name": "Anthony Lucas",
-        "injury_body_part": null,
+        "injury_body_part": "Undisclosed",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": true,
@@ -6065,13 +5988,13 @@
         "status": "Active",
         "team": "DET",
         "value": {
-          "confidence": 35.0,
-          "contender": 40.2,
+          "confidence": 55.0,
+          "contender": 28.7,
           "liquidity": 53.2,
-          "market": 40.2,
+          "market": 32.2,
           "player_id": "13358",
-          "rebuild": 55.2,
-          "risk": 24.0,
+          "rebuild": 47.2,
+          "risk": 34.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
@@ -6118,7 +6041,7 @@
         "age": 25,
         "age_bucket": "prime",
         "depth_chart_order": 2,
-        "depth_chart_position": "SS",
+        "depth_chart_position": "FS",
         "fantasy_positions": [
           "DB"
         ],
@@ -6411,43 +6334,6 @@
       },
       {
         "active": true,
-        "age": 23,
-        "age_bucket": "young",
-        "depth_chart_order": 11,
-        "depth_chart_position": "SWR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "first_name": "De'Zhaun",
-        "full_name": "De'Zhaun Stribling",
-        "injury_body_part": "Ankle",
-        "injury_notes": "Surgery",
-        "injury_status": "IR",
-        "is_reserve": true,
-        "is_starter": false,
-        "is_taxi": false,
-        "last_name": "Stribling",
-        "normalized_position": "WR",
-        "number": 7,
-        "player_id": "13417",
-        "position": "WR",
-        "search_full_name": "dezhaunstribling",
-        "status": "Inactive",
-        "team": "SF",
-        "value": {
-          "confidence": 55.0,
-          "contender": 20.9,
-          "liquidity": 92.2,
-          "market": 28.6,
-          "player_id": "13417",
-          "rebuild": 40.6,
-          "risk": 46.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 0
-      },
-      {
-        "active": true,
         "age": 22,
         "age_bucket": "young",
         "depth_chart_order": null,
@@ -6593,6 +6479,44 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 4
+      },
+      {
+        "active": true,
+        "age": 29,
+        "age_bucket": "veteran",
+        "depth_chart_order": 1,
+        "depth_chart_position": "ROLB",
+        "fantasy_positions": [
+          "DL",
+          "LB"
+        ],
+        "first_name": "Alex",
+        "full_name": "Alex Highsmith",
+        "injury_body_part": "Ankle",
+        "injury_notes": null,
+        "injury_status": "Out",
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "Highsmith",
+        "normalized_position": "LB",
+        "number": 56,
+        "player_id": "7113",
+        "position": "LB",
+        "search_full_name": "alexhighsmith",
+        "status": "Active",
+        "team": "PIT",
+        "value": {
+          "confidence": 55.0,
+          "contender": 26.0,
+          "liquidity": 49.9,
+          "market": 29.5,
+          "player_id": "7113",
+          "rebuild": 23.5,
+          "risk": 52.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 6
       },
       {
         "active": true,
@@ -7158,7 +7082,7 @@
           "age": 25,
           "age_bucket": "prime",
           "depth_chart_order": 2,
-          "depth_chart_position": "SS",
+          "depth_chart_position": "FS",
           "fantasy_positions": [
             "DB"
           ],
@@ -7195,7 +7119,7 @@
           "age": 26,
           "age_bucket": "prime",
           "depth_chart_order": 1,
-          "depth_chart_position": "FS",
+          "depth_chart_position": "SS",
           "fantasy_positions": [
             "DB"
           ],
@@ -7457,16 +7381,16 @@
           "active": true,
           "age": 22,
           "age_bucket": "young",
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 3,
+          "depth_chart_position": "LDE",
           "fantasy_positions": [
             "DL"
           ],
           "first_name": "Anthony",
           "full_name": "Anthony Lucas",
-          "injury_body_part": null,
+          "injury_body_part": "Undisclosed",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": true,
@@ -7479,13 +7403,13 @@
           "status": "Active",
           "team": "DET",
           "value": {
-            "confidence": 35.0,
-            "contender": 40.2,
+            "confidence": 55.0,
+            "contender": 28.7,
             "liquidity": 53.2,
-            "market": 40.2,
+            "market": 32.2,
             "player_id": "13358",
-            "rebuild": 55.2,
-            "risk": 24.0,
+            "rebuild": 47.2,
+            "risk": 34.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 0
@@ -7526,43 +7450,6 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 0
-        },
-        {
-          "active": true,
-          "age": 26,
-          "age_bucket": "prime",
-          "depth_chart_order": 1,
-          "depth_chart_position": "RDE",
-          "fantasy_positions": [
-            "DL"
-          ],
-          "first_name": "Jared",
-          "full_name": "Jared Verse",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": false,
-          "last_name": "Verse",
-          "normalized_position": "DL",
-          "number": 8,
-          "player_id": "11665",
-          "position": "DL",
-          "search_full_name": "jaredverse",
-          "status": "Active",
-          "team": "CLE",
-          "value": {
-            "confidence": 55.0,
-            "contender": 56.0,
-            "liquidity": 49.0,
-            "market": 56.0,
-            "player_id": "11665",
-            "rebuild": 59.0,
-            "risk": 24.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 2
         },
         {
           "active": true,
@@ -7944,6 +7831,44 @@
           "active": true,
           "age": 29,
           "age_bucket": "veteran",
+          "depth_chart_order": 1,
+          "depth_chart_position": "ROLB",
+          "fantasy_positions": [
+            "DL",
+            "LB"
+          ],
+          "first_name": "Alex",
+          "full_name": "Alex Highsmith",
+          "injury_body_part": "Ankle",
+          "injury_notes": null,
+          "injury_status": "Out",
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Highsmith",
+          "normalized_position": "LB",
+          "number": 56,
+          "player_id": "7113",
+          "position": "LB",
+          "search_full_name": "alexhighsmith",
+          "status": "Active",
+          "team": "PIT",
+          "value": {
+            "confidence": 55.0,
+            "contender": 26.0,
+            "liquidity": 49.9,
+            "market": 29.5,
+            "player_id": "7113",
+            "rebuild": 23.5,
+            "risk": 52.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 6
+        },
+        {
+          "active": true,
+          "age": 29,
+          "age_bucket": "veteran",
           "depth_chart_order": 2,
           "depth_chart_position": "RILB",
           "fantasy_positions": [
@@ -7951,9 +7876,9 @@
           ],
           "first_name": "Christian",
           "full_name": "Christian Rozeboom",
-          "injury_body_part": "Finger",
+          "injury_body_part": null,
           "injury_notes": null,
-          "injury_status": "IR",
+          "injury_status": null,
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -7963,16 +7888,16 @@
           "player_id": "7346",
           "position": "LB",
           "search_full_name": "christianrozeboom",
-          "status": "Inactive",
+          "status": "Active",
           "team": "TB",
           "value": {
             "confidence": 55.0,
-            "contender": 6.8,
+            "contender": 36.5,
             "liquidity": 49.9,
-            "market": 14.5,
+            "market": 36.5,
             "player_id": "7346",
-            "rebuild": 8.5,
-            "risk": 64.0,
+            "rebuild": 30.5,
+            "risk": 42.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 6
@@ -8535,6 +8460,43 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 1
+        },
+        {
+          "active": true,
+          "age": 25,
+          "age_bucket": "prime",
+          "depth_chart_order": 2,
+          "depth_chart_position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "first_name": "Kaelon",
+          "full_name": "Kaelon Black",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Black",
+          "normalized_position": "RB",
+          "number": 26,
+          "player_id": "13414",
+          "position": "RB",
+          "search_full_name": "kaelonblack",
+          "status": "Active",
+          "team": "SF",
+          "value": {
+            "confidence": 55.0,
+            "contender": 44.0,
+            "liquidity": 85.1,
+            "market": 44.0,
+            "player_id": "13414",
+            "rebuild": 50.0,
+            "risk": 40.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 0
         }
       ],
       "TE": [
@@ -8764,43 +8726,6 @@
         },
         {
           "active": true,
-          "age": 23,
-          "age_bucket": "young",
-          "depth_chart_order": 11,
-          "depth_chart_position": "SWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "first_name": "De'Zhaun",
-          "full_name": "De'Zhaun Stribling",
-          "injury_body_part": "Ankle",
-          "injury_notes": "Surgery",
-          "injury_status": "IR",
-          "is_reserve": true,
-          "is_starter": false,
-          "is_taxi": false,
-          "last_name": "Stribling",
-          "normalized_position": "WR",
-          "number": 7,
-          "player_id": "13417",
-          "position": "WR",
-          "search_full_name": "dezhaunstribling",
-          "status": "Inactive",
-          "team": "SF",
-          "value": {
-            "confidence": 55.0,
-            "contender": 20.9,
-            "liquidity": 92.2,
-            "market": 28.6,
-            "player_id": "13417",
-            "rebuild": 40.6,
-            "risk": 46.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 0
-        },
-        {
-          "active": true,
           "age": 24,
           "age_bucket": "young",
           "depth_chart_order": 3,
@@ -8987,8 +8912,7 @@
       ]
     },
     "reserve_ids": [
-      "12508",
-      "13417"
+      "12508"
     ],
     "roster_id": 2,
     "settings": {
@@ -9002,7 +8926,7 @@
       "ppts_decimal": 51,
       "ties": 0,
       "total_moves": 0,
-      "waiver_budget_used": 13,
+      "waiver_budget_used": 28,
       "waiver_position": 1,
       "wins": 2
     },
@@ -9453,7 +9377,7 @@
         "age": 23,
         "age_bucket": "young",
         "depth_chart_order": 1,
-        "depth_chart_position": "SS",
+        "depth_chart_position": "FS",
         "fantasy_positions": [
           "DB"
         ],
@@ -9637,7 +9561,7 @@
         "active": true,
         "age": 24,
         "age_bucket": "young",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -9660,11 +9584,11 @@
         "team": "MIN",
         "value": {
           "confidence": 55.0,
-          "contender": 56.3,
+          "contender": 59.3,
           "liquidity": 91.2,
-          "market": 56.3,
+          "market": 59.3,
           "player_id": "13075",
-          "rebuild": 65.3,
+          "rebuild": 68.3,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -10907,9 +10831,9 @@
         ],
         "first_name": "Myles",
         "full_name": "Myles Garrett",
-        "injury_body_part": null,
+        "injury_body_part": "Knee",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "is_reserve": false,
         "is_starter": true,
         "is_taxi": false,
@@ -10923,12 +10847,12 @@
         "team": "LAR",
         "value": {
           "confidence": 70.0,
-          "contender": 66.5,
+          "contender": 61.1,
           "liquidity": 44.9,
-          "market": 58.5,
+          "market": 54.5,
           "player_id": "3973",
-          "rebuild": 49.5,
-          "risk": 42.0,
+          "rebuild": 45.5,
+          "risk": 46.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 9
@@ -11011,8 +10935,8 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 3,
-        "depth_chart_position": "LWR",
+        "depth_chart_order": 2,
+        "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -11034,11 +10958,11 @@
         "team": "MIN",
         "value": {
           "confidence": 55.0,
-          "contender": 58.1,
+          "contender": 61.1,
           "liquidity": 92.2,
-          "market": 58.1,
+          "market": 61.1,
           "player_id": "12496",
-          "rebuild": 70.1,
+          "rebuild": 73.1,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -11086,7 +11010,7 @@
         "age": 27,
         "age_bucket": "prime",
         "depth_chart_order": 3,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -11160,7 +11084,7 @@
         "age": 23,
         "age_bucket": "young",
         "depth_chart_order": 1,
-        "depth_chart_position": "FS",
+        "depth_chart_position": "SS",
         "fantasy_positions": [
           "DB"
         ],
@@ -11197,7 +11121,7 @@
         "age": 27,
         "age_bucket": "prime",
         "depth_chart_order": 3,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -11498,7 +11422,7 @@
           "age": 23,
           "age_bucket": "young",
           "depth_chart_order": 1,
-          "depth_chart_position": "FS",
+          "depth_chart_position": "SS",
           "fantasy_positions": [
             "DB"
           ],
@@ -11685,7 +11609,7 @@
           "age": 23,
           "age_bucket": "young",
           "depth_chart_order": 1,
-          "depth_chart_position": "SS",
+          "depth_chart_position": "FS",
           "fantasy_positions": [
             "DB"
           ],
@@ -11841,9 +11765,9 @@
           ],
           "first_name": "Myles",
           "full_name": "Myles Garrett",
-          "injury_body_part": null,
+          "injury_body_part": "Knee",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
@@ -11857,12 +11781,12 @@
           "team": "LAR",
           "value": {
             "confidence": 70.0,
-            "contender": 66.5,
+            "contender": 61.1,
             "liquidity": 44.9,
-            "market": 58.5,
+            "market": 54.5,
             "player_id": "3973",
-            "rebuild": 49.5,
-            "risk": 42.0,
+            "rebuild": 45.5,
+            "risk": 46.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 9
@@ -13514,8 +13438,8 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 3,
-          "depth_chart_position": "LWR",
+          "depth_chart_order": 2,
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -13537,11 +13461,11 @@
           "team": "MIN",
           "value": {
             "confidence": 55.0,
-            "contender": 58.1,
+            "contender": 61.1,
             "liquidity": 92.2,
-            "market": 58.1,
+            "market": 61.1,
             "player_id": "12496",
-            "rebuild": 70.1,
+            "rebuild": 73.1,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -13588,7 +13512,7 @@
           "active": true,
           "age": 24,
           "age_bucket": "young",
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -13611,11 +13535,11 @@
           "team": "MIN",
           "value": {
             "confidence": 55.0,
-            "contender": 56.3,
+            "contender": 59.3,
             "liquidity": 91.2,
-            "market": 56.3,
+            "market": 59.3,
             "player_id": "13075",
-            "rebuild": 65.3,
+            "rebuild": 68.3,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -13737,7 +13661,7 @@
           "age": 27,
           "age_bucket": "prime",
           "depth_chart_order": 3,
-          "depth_chart_position": "RWR",
+          "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -13811,7 +13735,7 @@
           "age": 27,
           "age_bucket": "prime",
           "depth_chart_order": 3,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -14699,9 +14623,9 @@
         ],
         "first_name": "Kyren",
         "full_name": "Kyren Williams",
-        "injury_body_part": null,
+        "injury_body_part": "Toe",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "is_reserve": false,
         "is_starter": true,
         "is_taxi": false,
@@ -14715,12 +14639,12 @@
         "team": "LAR",
         "value": {
           "confidence": 70.0,
-          "contender": 74.5,
+          "contender": 69.1,
           "liquidity": 84.0,
-          "market": 66.5,
+          "market": 62.5,
           "player_id": "8150",
-          "rebuild": 64.5,
-          "risk": 46.0,
+          "rebuild": 60.5,
+          "risk": 50.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 4
@@ -18084,9 +18008,9 @@
           ],
           "first_name": "Kyren",
           "full_name": "Kyren Williams",
-          "injury_body_part": null,
+          "injury_body_part": "Toe",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
@@ -18100,12 +18024,12 @@
           "team": "LAR",
           "value": {
             "confidence": 70.0,
-            "contender": 74.5,
+            "contender": 69.1,
             "liquidity": 84.0,
-            "market": 66.5,
+            "market": 62.5,
             "player_id": "8150",
-            "rebuild": 64.5,
-            "risk": 46.0,
+            "rebuild": 60.5,
+            "risk": 50.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 4
@@ -19003,7 +18927,7 @@
         "age": 35,
         "age_bucket": "veteran",
         "depth_chart_order": 1,
-        "depth_chart_position": "LDE",
+        "depth_chart_position": "RDE",
         "fantasy_positions": [
           "DL"
         ],
@@ -19342,9 +19266,9 @@
         ],
         "first_name": "Deshaun",
         "full_name": "Deshaun Watson",
-        "injury_body_part": "Undisclosed",
+        "injury_body_part": "Knee",
         "injury_notes": null,
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": true,
         "is_taxi": false,
@@ -19358,12 +19282,12 @@
         "team": "CLE",
         "value": {
           "confidence": 70.0,
-          "contender": 87.5,
+          "contender": 79.4,
           "liquidity": 73.8,
-          "market": 80.9,
+          "market": 74.9,
           "player_id": "4017",
-          "rebuild": 68.9,
-          "risk": 34.0,
+          "rebuild": 62.9,
+          "risk": 40.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 9
@@ -20371,7 +20295,7 @@
         "active": true,
         "age": 26,
         "age_bucket": "prime",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "LDE",
         "fantasy_positions": [
           "DL"
@@ -20394,11 +20318,11 @@
         "team": "LAR",
         "value": {
           "confidence": 55.0,
-          "contender": 53.0,
+          "contender": 56.0,
           "liquidity": 49.0,
-          "market": 53.0,
+          "market": 56.0,
           "player_id": "11677",
-          "rebuild": 56.0,
+          "rebuild": 59.0,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -20526,9 +20450,9 @@
         ],
         "first_name": "Harrison",
         "full_name": "Harrison Wallace III",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
+        "injury_body_part": "Quadriceps",
+        "injury_notes": "Bruise",
+        "injury_status": "Questionable",
         "is_reserve": false,
         "is_starter": true,
         "is_taxi": false,
@@ -20542,12 +20466,12 @@
         "team": "ARI",
         "value": {
           "confidence": 70.0,
-          "contender": 87.6,
+          "contender": 82.2,
           "liquidity": 92.2,
-          "market": 79.6,
+          "market": 75.6,
           "player_id": "13670",
-          "rebuild": 91.6,
-          "risk": 24.0,
+          "rebuild": 87.6,
+          "risk": 28.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
@@ -22044,7 +21968,7 @@
           "active": true,
           "age": 26,
           "age_bucket": "prime",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LDE",
           "fantasy_positions": [
             "DL"
@@ -22067,11 +21991,11 @@
           "team": "LAR",
           "value": {
             "confidence": 55.0,
-            "contender": 53.0,
+            "contender": 56.0,
             "liquidity": 49.0,
-            "market": 53.0,
+            "market": 56.0,
             "player_id": "11677",
-            "rebuild": 56.0,
+            "rebuild": 59.0,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -22120,7 +22044,7 @@
           "age": 35,
           "age_bucket": "veteran",
           "depth_chart_order": 1,
-          "depth_chart_position": "LDE",
+          "depth_chart_position": "RDE",
           "fantasy_positions": [
             "DL"
           ],
@@ -22463,9 +22387,9 @@
           ],
           "first_name": "Deshaun",
           "full_name": "Deshaun Watson",
-          "injury_body_part": "Undisclosed",
+          "injury_body_part": "Knee",
           "injury_notes": null,
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
@@ -22479,12 +22403,12 @@
           "team": "CLE",
           "value": {
             "confidence": 70.0,
-            "contender": 87.5,
+            "contender": 79.4,
             "liquidity": 73.8,
-            "market": 80.9,
+            "market": 74.9,
             "player_id": "4017",
-            "rebuild": 68.9,
-            "risk": 34.0,
+            "rebuild": 62.9,
+            "risk": 40.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 9
@@ -23320,9 +23244,9 @@
           ],
           "first_name": "Harrison",
           "full_name": "Harrison Wallace III",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
+          "injury_body_part": "Quadriceps",
+          "injury_notes": "Bruise",
+          "injury_status": "Questionable",
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
@@ -23336,12 +23260,12 @@
           "team": "ARI",
           "value": {
             "confidence": 70.0,
-            "contender": 87.6,
+            "contender": 82.2,
             "liquidity": 92.2,
-            "market": 79.6,
+            "market": 75.6,
             "player_id": "13670",
-            "rebuild": 91.6,
-            "risk": 24.0,
+            "rebuild": 87.6,
+            "risk": 28.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 0
@@ -24116,7 +24040,7 @@
         "age": 23,
         "age_bucket": "young",
         "depth_chart_order": 3,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -24819,7 +24743,7 @@
         "age": 22,
         "age_bucket": "young",
         "depth_chart_order": 2,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -25742,7 +25666,7 @@
       },
       {
         "active": true,
-        "age": 22,
+        "age": 23,
         "age_bucket": "young",
         "depth_chart_order": 3,
         "depth_chart_position": "RILB",
@@ -25767,11 +25691,11 @@
         "team": "NE",
         "value": {
           "confidence": 55.0,
-          "contender": 14.7,
-          "liquidity": 57.2,
-          "market": 22.4,
+          "contender": 15.9,
+          "liquidity": 56.2,
+          "market": 23.6,
           "player_id": "13915",
-          "rebuild": 37.4,
+          "rebuild": 35.6,
           "risk": 46.0,
           "source": "heuristic-v0.2"
         },
@@ -25911,16 +25835,16 @@
         "player_id": "6119",
         "position": "LB",
         "search_full_name": "devinwhite",
-        "status": "Inactive",
+        "status": "Active",
         "team": "DET",
         "value": {
           "confidence": 55.0,
-          "contender": 9.8,
+          "contender": 26.0,
           "liquidity": 51.0,
-          "market": 17.5,
+          "market": 29.5,
           "player_id": "6119",
-          "rebuild": 14.5,
-          "risk": 58.0,
+          "rebuild": 26.5,
+          "risk": 46.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 7
@@ -27047,7 +26971,7 @@
         },
         {
           "active": true,
-          "age": 22,
+          "age": 23,
           "age_bucket": "young",
           "depth_chart_order": 3,
           "depth_chart_position": "RILB",
@@ -27072,11 +26996,11 @@
           "team": "NE",
           "value": {
             "confidence": 55.0,
-            "contender": 14.7,
-            "liquidity": 57.2,
-            "market": 22.4,
+            "contender": 15.9,
+            "liquidity": 56.2,
+            "market": 23.6,
             "player_id": "13915",
-            "rebuild": 37.4,
+            "rebuild": 35.6,
             "risk": 46.0,
             "source": "heuristic-v0.2"
           },
@@ -27179,16 +27103,16 @@
           "player_id": "6119",
           "position": "LB",
           "search_full_name": "devinwhite",
-          "status": "Inactive",
+          "status": "Active",
           "team": "DET",
           "value": {
             "confidence": 55.0,
-            "contender": 9.8,
+            "contender": 26.0,
             "liquidity": 51.0,
-            "market": 17.5,
+            "market": 29.5,
             "player_id": "6119",
-            "rebuild": 14.5,
-            "risk": 58.0,
+            "rebuild": 26.5,
+            "risk": 46.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 7
@@ -27835,7 +27759,7 @@
           "age": 22,
           "age_bucket": "young",
           "depth_chart_order": 2,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -28057,7 +27981,7 @@
           "age": 23,
           "age_bucket": "young",
           "depth_chart_order": 3,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -28475,6 +28399,7 @@
       "8385",
       "11647",
       "8138",
+      "5995",
       "7828",
       "11579",
       "7553",
@@ -28634,7 +28559,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 5,
+        "depth_chart_order": 6,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -28783,7 +28708,7 @@
         "age": 26,
         "age_bucket": "prime",
         "depth_chart_order": 1,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -30670,6 +30595,43 @@
       },
       {
         "active": true,
+        "age": 29,
+        "age_bucket": "veteran",
+        "depth_chart_order": 2,
+        "depth_chart_position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "first_name": "Justice",
+        "full_name": "Justice Hill",
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "Hill",
+        "normalized_position": "RB",
+        "number": 43,
+        "player_id": "5995",
+        "position": "RB",
+        "search_full_name": "justicehill",
+        "status": "Active",
+        "team": "BAL",
+        "value": {
+          "confidence": 55.0,
+          "contender": 28.5,
+          "liquidity": 80.9,
+          "market": 28.5,
+          "player_id": "5995",
+          "rebuild": 17.5,
+          "risk": 64.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 7
+      },
+      {
+        "active": true,
         "age": 27,
         "age_bucket": "prime",
         "depth_chart_order": 2,
@@ -32314,7 +32276,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 5,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -32420,6 +32382,43 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 4
+        },
+        {
+          "active": true,
+          "age": 29,
+          "age_bucket": "veteran",
+          "depth_chart_order": 2,
+          "depth_chart_position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "first_name": "Justice",
+          "full_name": "Justice Hill",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Hill",
+          "normalized_position": "RB",
+          "number": 43,
+          "player_id": "5995",
+          "position": "RB",
+          "search_full_name": "justicehill",
+          "status": "Active",
+          "team": "BAL",
+          "value": {
+            "confidence": 55.0,
+            "contender": 28.5,
+            "liquidity": 80.9,
+            "market": 28.5,
+            "player_id": "5995",
+            "rebuild": 17.5,
+            "risk": 64.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 7
         }
       ],
       "TE": [
@@ -32689,7 +32688,7 @@
           "age": 26,
           "age_bucket": "prime",
           "depth_chart_order": 1,
-          "depth_chart_position": "RWR",
+          "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -33261,7 +33260,7 @@
       "ppts_decimal": 59,
       "ties": 0,
       "total_moves": 0,
-      "waiver_budget_used": 5,
+      "waiver_budget_used": 30,
       "waiver_position": 9,
       "wins": 9
     },
@@ -34259,7 +34258,7 @@
         "age": 25,
         "age_bucket": "prime",
         "depth_chart_order": 1,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -34488,9 +34487,9 @@
         ],
         "first_name": "Kam",
         "full_name": "Kam Curl",
-        "injury_body_part": null,
+        "injury_body_part": "Toe",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -34504,12 +34503,12 @@
         "team": "LAR",
         "value": {
           "confidence": 55.0,
-          "contender": 40.5,
+          "contender": 35.1,
           "liquidity": 38.0,
-          "market": 40.5,
+          "market": 36.5,
           "player_id": "7136",
-          "rebuild": 40.5,
-          "risk": 30.0,
+          "rebuild": 36.5,
+          "risk": 34.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 6
@@ -35037,8 +35036,8 @@
         "active": true,
         "age": 29,
         "age_bucket": "veteran",
-        "depth_chart_order": 2,
-        "depth_chart_position": "SWR",
+        "depth_chart_order": null,
+        "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
         ],
@@ -35059,12 +35058,12 @@
         "status": "Active",
         "team": "MIN",
         "value": {
-          "confidence": 55.0,
-          "contender": 47.5,
+          "confidence": 35.0,
+          "contender": 42.5,
           "liquidity": 85.9,
-          "market": 47.5,
+          "market": 42.5,
           "player_id": "7049",
-          "rebuild": 41.5,
+          "rebuild": 36.5,
           "risk": 42.0,
           "source": "heuristic-v0.2"
         },
@@ -35491,9 +35490,9 @@
           ],
           "first_name": "Kam",
           "full_name": "Kam Curl",
-          "injury_body_part": null,
+          "injury_body_part": "Toe",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -35507,12 +35506,12 @@
           "team": "LAR",
           "value": {
             "confidence": 55.0,
-            "contender": 40.5,
+            "contender": 35.1,
             "liquidity": 38.0,
-            "market": 40.5,
+            "market": 36.5,
             "player_id": "7136",
-            "rebuild": 40.5,
-            "risk": 30.0,
+            "rebuild": 36.5,
+            "risk": 34.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 6
@@ -36907,7 +36906,7 @@
           "age": 25,
           "age_bucket": "prime",
           "depth_chart_order": 1,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
           ],
@@ -36943,8 +36942,8 @@
           "active": true,
           "age": 29,
           "age_bucket": "veteran",
-          "depth_chart_order": 2,
-          "depth_chart_position": "SWR",
+          "depth_chart_order": null,
+          "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
           ],
@@ -36965,12 +36964,12 @@
           "status": "Active",
           "team": "MIN",
           "value": {
-            "confidence": 55.0,
-            "contender": 47.5,
+            "confidence": 35.0,
+            "contender": 42.5,
             "liquidity": 85.9,
-            "market": 47.5,
+            "market": 42.5,
             "player_id": "7049",
-            "rebuild": 41.5,
+            "rebuild": 36.5,
             "risk": 42.0,
             "source": "heuristic-v0.2"
           },
@@ -37216,7 +37215,7 @@
         "age": 26,
         "age_bucket": "prime",
         "depth_chart_order": 1,
-        "depth_chart_position": "LCB",
+        "depth_chart_position": "RCB",
         "fantasy_positions": [
           "DB"
         ],
@@ -37290,7 +37289,7 @@
         "age": 27,
         "age_bucket": "prime",
         "depth_chart_order": 1,
-        "depth_chart_position": "RDE",
+        "depth_chart_position": "NT",
         "fantasy_positions": [
           "DL"
         ],
@@ -39667,7 +39666,7 @@
           "age": 26,
           "age_bucket": "prime",
           "depth_chart_order": 1,
-          "depth_chart_position": "LCB",
+          "depth_chart_position": "RCB",
           "fantasy_positions": [
             "DB"
           ],
@@ -40006,7 +40005,7 @@
           "age": 27,
           "age_bucket": "prime",
           "depth_chart_order": 1,
-          "depth_chart_position": "RDE",
+          "depth_chart_position": "NT",
           "fantasy_positions": [
             "DL"
           ],
@@ -42598,7 +42597,7 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "LDE",
         "fantasy_positions": [
           "DL"
@@ -42621,11 +42620,11 @@
         "team": "DET",
         "value": {
           "confidence": 55.0,
-          "contender": 46.4,
+          "contender": 49.4,
           "liquidity": 52.2,
-          "market": 46.4,
+          "market": 49.4,
           "player_id": "13458",
-          "rebuild": 58.4,
+          "rebuild": 61.4,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -42895,7 +42894,7 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 5,
+        "depth_chart_order": 4,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -42918,11 +42917,11 @@
         "team": "CAR",
         "value": {
           "confidence": 55.0,
-          "contender": 25.3,
+          "contender": 28.3,
           "liquidity": 87.2,
-          "market": 33.0,
+          "market": 36.0,
           "player_id": "11583",
-          "rebuild": 45.0,
+          "rebuild": 48.0,
           "risk": 56.0,
           "source": "heuristic-v0.2"
         },
@@ -44832,7 +44831,7 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LDE",
           "fantasy_positions": [
             "DL"
@@ -44855,11 +44854,11 @@
           "team": "DET",
           "value": {
             "confidence": 55.0,
-            "contender": 46.4,
+            "contender": 49.4,
             "liquidity": 52.2,
-            "market": 46.4,
+            "market": 49.4,
             "player_id": "13458",
-            "rebuild": 58.4,
+            "rebuild": 61.4,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -45988,7 +45987,7 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -46011,11 +46010,11 @@
           "team": "CAR",
           "value": {
             "confidence": 55.0,
-            "contender": 25.3,
+            "contender": 28.3,
             "liquidity": 87.2,
-            "market": 33.0,
+            "market": 36.0,
             "player_id": "11583",
-            "rebuild": 45.0,
+            "rebuild": 48.0,
             "risk": 56.0,
             "source": "heuristic-v0.2"
           },
@@ -46954,9 +46953,9 @@
         ],
         "first_name": "Tez",
         "full_name": "Tez Johnson",
-        "injury_body_part": "Illness",
+        "injury_body_part": null,
         "injury_notes": null,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -46970,12 +46969,12 @@
         "team": "TB",
         "value": {
           "confidence": 55.0,
-          "contender": 53.9,
+          "contender": 59.3,
           "liquidity": 91.2,
-          "market": 55.3,
+          "market": 59.3,
           "player_id": "12485",
-          "rebuild": 64.3,
-          "risk": 28.0,
+          "rebuild": 68.3,
+          "risk": 24.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 1
@@ -48366,9 +48365,9 @@
         ],
         "first_name": "Marco",
         "full_name": "Marco Wilson",
-        "injury_body_part": null,
+        "injury_body_part": "Coach's Decision",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -48382,12 +48381,12 @@
         "team": "CAR",
         "value": {
           "confidence": 55.0,
-          "contender": 34.5,
+          "contender": 21.0,
           "liquidity": 38.0,
-          "market": 34.5,
+          "market": 24.5,
           "player_id": "7708",
-          "rebuild": 34.5,
-          "risk": 30.0,
+          "rebuild": 24.5,
+          "risk": 40.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 5
@@ -49213,7 +49212,7 @@
         "age": 22,
         "age_bucket": "young",
         "depth_chart_order": 2,
-        "depth_chart_position": "SS",
+        "depth_chart_position": "NB",
         "fantasy_positions": [
           "LB"
         ],
@@ -49481,9 +49480,9 @@
           ],
           "first_name": "Marco",
           "full_name": "Marco Wilson",
-          "injury_body_part": null,
+          "injury_body_part": "Coach's Decision",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -49497,12 +49496,12 @@
           "team": "CAR",
           "value": {
             "confidence": 55.0,
-            "contender": 34.5,
+            "contender": 21.0,
             "liquidity": 38.0,
-            "market": 34.5,
+            "market": 24.5,
             "player_id": "7708",
-            "rebuild": 34.5,
-            "risk": 30.0,
+            "rebuild": 24.5,
+            "risk": 40.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 5
@@ -50153,7 +50152,7 @@
           "age": 22,
           "age_bucket": "young",
           "depth_chart_order": 2,
-          "depth_chart_position": "SS",
+          "depth_chart_position": "NB",
           "fantasy_positions": [
             "LB"
           ],
@@ -51540,9 +51539,9 @@
           ],
           "first_name": "Tez",
           "full_name": "Tez Johnson",
-          "injury_body_part": "Illness",
+          "injury_body_part": null,
           "injury_notes": null,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -51556,12 +51555,12 @@
           "team": "TB",
           "value": {
             "confidence": 55.0,
-            "contender": 53.9,
+            "contender": 59.3,
             "liquidity": 91.2,
-            "market": 55.3,
+            "market": 59.3,
             "player_id": "12485",
-            "rebuild": 64.3,
-            "risk": 28.0,
+            "rebuild": 68.3,
+            "risk": 24.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 1
@@ -52867,9 +52866,9 @@
         ],
         "first_name": "Dameon",
         "full_name": "Dameon Pierce",
-        "injury_body_part": "Undisclosed",
+        "injury_body_part": null,
         "injury_notes": null,
-        "injury_status": "Questionable",
+        "injury_status": null,
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -52879,16 +52878,16 @@
         "player_id": "8129",
         "position": "RB",
         "search_full_name": "dameonpierce",
-        "status": "Inactive",
-        "team": null,
+        "status": "Active",
+        "team": "CHI",
         "value": {
           "confidence": 35.0,
-          "contender": 16.9,
+          "contender": 38.5,
           "liquidity": 84.0,
-          "market": 22.5,
+          "market": 38.5,
           "player_id": "8129",
-          "rebuild": 20.5,
-          "risk": 62.0,
+          "rebuild": 36.5,
+          "risk": 46.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 4
@@ -52972,7 +52971,7 @@
         "age": 24,
         "age_bucket": "young",
         "depth_chart_order": 4,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
         ],
@@ -55951,9 +55950,9 @@
           ],
           "first_name": "Dameon",
           "full_name": "Dameon Pierce",
-          "injury_body_part": "Undisclosed",
+          "injury_body_part": null,
           "injury_notes": null,
-          "injury_status": "Questionable",
+          "injury_status": null,
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -55963,16 +55962,16 @@
           "player_id": "8129",
           "position": "RB",
           "search_full_name": "dameonpierce",
-          "status": "Inactive",
-          "team": null,
+          "status": "Active",
+          "team": "CHI",
           "value": {
             "confidence": 35.0,
-            "contender": 16.9,
+            "contender": 38.5,
             "liquidity": 84.0,
-            "market": 22.5,
+            "market": 38.5,
             "player_id": "8129",
-            "rebuild": 20.5,
-            "risk": 62.0,
+            "rebuild": 36.5,
+            "risk": 46.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 4
@@ -56615,7 +56614,7 @@
           "age": 24,
           "age_bucket": "young",
           "depth_chart_order": 4,
-          "depth_chart_position": "LWR",
+          "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
           ],
