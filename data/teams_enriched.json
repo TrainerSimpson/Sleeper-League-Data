@@ -12,7 +12,6 @@
       "8188",
       "9756",
       "11712",
-      "12617",
       "11604",
       "6888",
       "8162",
@@ -49,6 +48,7 @@
       "7677",
       "843",
       "13417",
+      "13360",
       "12522",
       "12585",
       "12504",
@@ -60,7 +60,6 @@
       "8362",
       "11589",
       "13363",
-      "3634",
       "6804",
       "13576",
       "4964",
@@ -256,43 +255,6 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 2
-      },
-      {
-        "active": true,
-        "age": 26,
-        "age_bucket": "prime",
-        "depth_chart_order": 1,
-        "depth_chart_position": "LOLB",
-        "fantasy_positions": [
-          "LB"
-        ],
-        "first_name": "Demetrius",
-        "full_name": "Demetrius Knight Jr.",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": false,
-        "last_name": "Knight Jr.",
-        "normalized_position": "LB",
-        "number": 44,
-        "player_id": "12617",
-        "position": "LB",
-        "search_full_name": "demetriusknightjr",
-        "status": "Active",
-        "team": "CIN",
-        "value": {
-          "confidence": 55.0,
-          "contender": 45.5,
-          "liquidity": 53.0,
-          "market": 45.5,
-          "player_id": "12617",
-          "rebuild": 48.5,
-          "risk": 24.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 1
       },
       {
         "active": true,
@@ -939,8 +901,8 @@
         "injury_notes": null,
         "injury_status": null,
         "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": true,
+        "is_starter": true,
+        "is_taxi": false,
         "last_name": "Sanders",
         "normalized_position": "RB",
         "number": 23,
@@ -950,12 +912,12 @@
         "status": "Active",
         "team": "CLE",
         "value": {
-          "confidence": 55.0,
-          "contender": 50.5,
+          "confidence": 70.0,
+          "contender": 78.5,
           "liquidity": 86.2,
-          "market": 50.5,
+          "market": 70.5,
           "player_id": "12472",
-          "rebuild": 59.5,
+          "rebuild": 79.5,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -1495,7 +1457,7 @@
         "injury_notes": "Strain",
         "injury_status": "IR",
         "is_reserve": false,
-        "is_starter": true,
+        "is_starter": false,
         "is_taxi": false,
         "last_name": "Tracy Jr.",
         "normalized_position": "RB",
@@ -1506,12 +1468,12 @@
         "status": "Inactive",
         "team": "NYG",
         "value": {
-          "confidence": 70.0,
-          "contender": 26.3,
+          "confidence": 55.0,
+          "contender": 0.0,
           "liquidity": 83.0,
-          "market": 26.0,
+          "market": 6.0,
           "player_id": "11655",
-          "rebuild": 21.0,
+          "rebuild": 1.0,
           "risk": 74.0,
           "source": "heuristic-v0.2"
         },
@@ -1624,6 +1586,43 @@
           "player_id": "13417",
           "rebuild": 40.6,
           "risk": 46.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 0
+      },
+      {
+        "active": true,
+        "age": 22,
+        "age_bucket": "young",
+        "depth_chart_order": 2,
+        "depth_chart_position": "FS",
+        "fantasy_positions": [
+          "DB"
+        ],
+        "first_name": "Emmanuel",
+        "full_name": "Emmanuel McNeil-Warren",
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "McNeil-Warren",
+        "normalized_position": "DB",
+        "number": 28,
+        "player_id": "13360",
+        "position": "DB",
+        "search_full_name": "emmanuelmcneilwarren",
+        "status": "Active",
+        "team": "CLE",
+        "value": {
+          "confidence": 55.0,
+          "contender": 42.4,
+          "liquidity": 43.2,
+          "market": 42.4,
+          "player_id": "13360",
+          "rebuild": 57.4,
+          "risk": 24.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
@@ -2035,43 +2034,6 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
-      },
-      {
-        "active": true,
-        "age": 32,
-        "age_bucket": "veteran",
-        "depth_chart_order": 3,
-        "depth_chart_position": "SWR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "first_name": "Kalif",
-        "full_name": "Kalif Raymond",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": false,
-        "last_name": "Raymond",
-        "normalized_position": "WR",
-        "number": 14,
-        "player_id": "3634",
-        "position": "WR",
-        "search_full_name": "kalifraymond",
-        "status": "Active",
-        "team": "CHI",
-        "value": {
-          "confidence": 55.0,
-          "contender": 35.5,
-          "liquidity": 82.8,
-          "market": 35.5,
-          "player_id": "3634",
-          "rebuild": 20.5,
-          "risk": 60.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 10
       },
       {
         "active": true,
@@ -2520,6 +2482,43 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 8
+        },
+        {
+          "active": true,
+          "age": 22,
+          "age_bucket": "young",
+          "depth_chart_order": 2,
+          "depth_chart_position": "FS",
+          "fantasy_positions": [
+            "DB"
+          ],
+          "first_name": "Emmanuel",
+          "full_name": "Emmanuel McNeil-Warren",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "McNeil-Warren",
+          "normalized_position": "DB",
+          "number": 28,
+          "player_id": "13360",
+          "position": "DB",
+          "search_full_name": "emmanuelmcneilwarren",
+          "status": "Active",
+          "team": "CLE",
+          "value": {
+            "confidence": 55.0,
+            "contender": 42.4,
+            "liquidity": 43.2,
+            "market": 42.4,
+            "player_id": "13360",
+            "rebuild": 57.4,
+            "risk": 24.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 0
         },
         {
           "active": true,
@@ -3346,43 +3345,6 @@
           "active": true,
           "age": 26,
           "age_bucket": "prime",
-          "depth_chart_order": 1,
-          "depth_chart_position": "LOLB",
-          "fantasy_positions": [
-            "LB"
-          ],
-          "first_name": "Demetrius",
-          "full_name": "Demetrius Knight Jr.",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": false,
-          "last_name": "Knight Jr.",
-          "normalized_position": "LB",
-          "number": 44,
-          "player_id": "12617",
-          "position": "LB",
-          "search_full_name": "demetriusknightjr",
-          "status": "Active",
-          "team": "CIN",
-          "value": {
-            "confidence": 55.0,
-            "contender": 45.5,
-            "liquidity": 53.0,
-            "market": 45.5,
-            "player_id": "12617",
-            "rebuild": 48.5,
-            "risk": 24.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 1
-        },
-        {
-          "active": true,
-          "age": 26,
-          "age_bucket": "prime",
           "depth_chart_order": null,
           "depth_chart_position": "LB",
           "fantasy_positions": [
@@ -3830,40 +3792,40 @@
         },
         {
           "active": true,
-          "age": 27,
-          "age_bucket": "prime",
-          "depth_chart_order": 5,
+          "age": 24,
+          "age_bucket": "young",
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
-          "first_name": "Tyrone",
-          "full_name": "Tyrone Tracy Jr.",
-          "injury_body_part": "Hamstring",
-          "injury_notes": "Strain",
-          "injury_status": "IR",
+          "first_name": "Raheim",
+          "full_name": "Raheim Sanders",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
-          "last_name": "Tracy Jr.",
+          "last_name": "Sanders",
           "normalized_position": "RB",
-          "number": 29,
-          "player_id": "11655",
+          "number": 23,
+          "player_id": "12472",
           "position": "RB",
-          "search_full_name": "tyronetracyjr",
-          "status": "Inactive",
-          "team": "NYG",
+          "search_full_name": "raheimsanders",
+          "status": "Active",
+          "team": "CLE",
           "value": {
             "confidence": 70.0,
-            "contender": 26.3,
-            "liquidity": 83.0,
-            "market": 26.0,
-            "player_id": "11655",
-            "rebuild": 21.0,
-            "risk": 74.0,
+            "contender": 78.5,
+            "liquidity": 86.2,
+            "market": 70.5,
+            "player_id": "12472",
+            "rebuild": 79.5,
+            "risk": 34.0,
             "source": "heuristic-v0.2"
           },
-          "years_exp": 2
+          "years_exp": 1
         },
         {
           "active": true,
@@ -4009,43 +3971,6 @@
             "player_id": "12512",
             "rebuild": 55.5,
             "risk": 44.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 1
-        },
-        {
-          "active": true,
-          "age": 24,
-          "age_bucket": "young",
-          "depth_chart_order": 2,
-          "depth_chart_position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "first_name": "Raheim",
-          "full_name": "Raheim Sanders",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": true,
-          "last_name": "Sanders",
-          "normalized_position": "RB",
-          "number": 23,
-          "player_id": "12472",
-          "position": "RB",
-          "search_full_name": "raheimsanders",
-          "status": "Active",
-          "team": "CLE",
-          "value": {
-            "confidence": 55.0,
-            "contender": 50.5,
-            "liquidity": 86.2,
-            "market": 50.5,
-            "player_id": "12472",
-            "rebuild": 59.5,
-            "risk": 34.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 1
@@ -4234,6 +4159,43 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 1
+        },
+        {
+          "active": true,
+          "age": 27,
+          "age_bucket": "prime",
+          "depth_chart_order": 5,
+          "depth_chart_position": "RB",
+          "fantasy_positions": [
+            "RB"
+          ],
+          "first_name": "Tyrone",
+          "full_name": "Tyrone Tracy Jr.",
+          "injury_body_part": "Hamstring",
+          "injury_notes": "Strain",
+          "injury_status": "IR",
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Tracy Jr.",
+          "normalized_position": "RB",
+          "number": 29,
+          "player_id": "11655",
+          "position": "RB",
+          "search_full_name": "tyronetracyjr",
+          "status": "Inactive",
+          "team": "NYG",
+          "value": {
+            "confidence": 55.0,
+            "contender": 0.0,
+            "liquidity": 83.0,
+            "market": 6.0,
+            "player_id": "11655",
+            "rebuild": 1.0,
+            "risk": 74.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 2
         }
       ],
       "TE": [
@@ -4719,43 +4681,6 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 5
-        },
-        {
-          "active": true,
-          "age": 32,
-          "age_bucket": "veteran",
-          "depth_chart_order": 3,
-          "depth_chart_position": "SWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "first_name": "Kalif",
-          "full_name": "Kalif Raymond",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": false,
-          "last_name": "Raymond",
-          "normalized_position": "WR",
-          "number": 14,
-          "player_id": "3634",
-          "position": "WR",
-          "search_full_name": "kalifraymond",
-          "status": "Active",
-          "team": "CHI",
-          "value": {
-            "confidence": 55.0,
-            "contender": 35.5,
-            "liquidity": 82.8,
-            "market": 35.5,
-            "player_id": "3634",
-            "rebuild": 20.5,
-            "risk": 60.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 10
         }
       ]
     },
@@ -4782,7 +4707,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 95,
-      "waiver_position": 9,
+      "waiver_position": 8,
       "wins": 3
     },
     "starter_ids": [
@@ -4796,7 +4721,7 @@
       "11604",
       "9756",
       "9754",
-      "11655",
+      "12472",
       "12522",
       "11665",
       "5816",
@@ -4814,7 +4739,6 @@
     "taxi_ids": [
       "12467",
       "12471",
-      "12472",
       "12543",
       "12593",
       "12969",
@@ -13754,7 +13678,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 86,
-      "waiver_position": 8,
+      "waiver_position": 7,
       "wins": 8
     },
     "starter_ids": [
@@ -13805,11 +13729,11 @@
     "owner_id": "1359103179693789184",
     "player_ids": [
       "5846",
-      "11068",
       "12625",
       "13341",
       "4033",
       "6118",
+      "12617",
       "13390",
       "5036",
       "11421",
@@ -13846,7 +13770,6 @@
       "11686",
       "13485",
       "13362",
-      "13360",
       "10927",
       "7726",
       "12489",
@@ -13907,43 +13830,6 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 7
-      },
-      {
-        "active": true,
-        "age": 27,
-        "age_bucket": "prime",
-        "depth_chart_order": 6,
-        "depth_chart_position": "SWR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "first_name": "Mitch",
-        "full_name": "Mitch Tinsley",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": false,
-        "last_name": "Tinsley",
-        "normalized_position": "WR",
-        "number": 82,
-        "player_id": "11068",
-        "position": "WR",
-        "search_full_name": "mitchtinsley",
-        "status": "Active",
-        "team": "CIN",
-        "value": {
-          "confidence": 55.0,
-          "contender": 44.5,
-          "liquidity": 88.0,
-          "market": 44.5,
-          "player_id": "11068",
-          "rebuild": 44.5,
-          "risk": 30.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 3
       },
       {
         "active": true,
@@ -14093,6 +13979,43 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 7
+      },
+      {
+        "active": true,
+        "age": 26,
+        "age_bucket": "prime",
+        "depth_chart_order": 1,
+        "depth_chart_position": "LOLB",
+        "fantasy_positions": [
+          "LB"
+        ],
+        "first_name": "Demetrius",
+        "full_name": "Demetrius Knight Jr.",
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "is_reserve": false,
+        "is_starter": true,
+        "is_taxi": false,
+        "last_name": "Knight Jr.",
+        "normalized_position": "LB",
+        "number": 44,
+        "player_id": "12617",
+        "position": "LB",
+        "search_full_name": "demetriusknightjr",
+        "status": "Active",
+        "team": "CIN",
+        "value": {
+          "confidence": 70.0,
+          "contender": 73.5,
+          "liquidity": 53.0,
+          "market": 65.5,
+          "player_id": "12617",
+          "rebuild": 68.5,
+          "risk": 24.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 1
       },
       {
         "active": true,
@@ -14405,7 +14328,7 @@
         "injury_notes": null,
         "injury_status": null,
         "is_reserve": false,
-        "is_starter": true,
+        "is_starter": false,
         "is_taxi": false,
         "last_name": "Elliss",
         "normalized_position": "LB",
@@ -14416,12 +14339,12 @@
         "status": "Active",
         "team": "NO",
         "value": {
-          "confidence": 70.0,
-          "contender": 61.5,
+          "confidence": 55.0,
+          "contender": 33.5,
           "liquidity": 47.8,
-          "market": 53.5,
+          "market": 33.5,
           "player_id": "6302",
-          "rebuild": 41.5,
+          "rebuild": 21.5,
           "risk": 54.0,
           "source": "heuristic-v0.2"
         },
@@ -15423,43 +15346,6 @@
           "market": 47.6,
           "player_id": "13362",
           "rebuild": 56.6,
-          "risk": 24.0,
-          "source": "heuristic-v0.2"
-        },
-        "years_exp": 0
-      },
-      {
-        "active": true,
-        "age": 22,
-        "age_bucket": "young",
-        "depth_chart_order": 2,
-        "depth_chart_position": "FS",
-        "fantasy_positions": [
-          "DB"
-        ],
-        "first_name": "Emmanuel",
-        "full_name": "Emmanuel McNeil-Warren",
-        "injury_body_part": null,
-        "injury_notes": null,
-        "injury_status": null,
-        "is_reserve": false,
-        "is_starter": false,
-        "is_taxi": true,
-        "last_name": "McNeil-Warren",
-        "normalized_position": "DB",
-        "number": 28,
-        "player_id": "13360",
-        "position": "DB",
-        "search_full_name": "emmanuelmcneilwarren",
-        "status": "Active",
-        "team": "CLE",
-        "value": {
-          "confidence": 55.0,
-          "contender": 42.4,
-          "liquidity": 43.2,
-          "market": 42.4,
-          "player_id": "13360",
-          "rebuild": 57.4,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -16547,43 +16433,6 @@
           "age": 22,
           "age_bucket": "young",
           "depth_chart_order": 2,
-          "depth_chart_position": "FS",
-          "fantasy_positions": [
-            "DB"
-          ],
-          "first_name": "Emmanuel",
-          "full_name": "Emmanuel McNeil-Warren",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": true,
-          "last_name": "McNeil-Warren",
-          "normalized_position": "DB",
-          "number": 28,
-          "player_id": "13360",
-          "position": "DB",
-          "search_full_name": "emmanuelmcneilwarren",
-          "status": "Active",
-          "team": "CLE",
-          "value": {
-            "confidence": 55.0,
-            "contender": 42.4,
-            "liquidity": 43.2,
-            "market": 42.4,
-            "player_id": "13360",
-            "rebuild": 57.4,
-            "risk": 24.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 0
-        },
-        {
-          "active": true,
-          "age": 22,
-          "age_bucket": "young",
-          "depth_chart_order": 2,
           "depth_chart_position": "NB",
           "fantasy_positions": [
             "DB"
@@ -17475,6 +17324,43 @@
         },
         {
           "active": true,
+          "age": 26,
+          "age_bucket": "prime",
+          "depth_chart_order": 1,
+          "depth_chart_position": "LOLB",
+          "fantasy_positions": [
+            "LB"
+          ],
+          "first_name": "Demetrius",
+          "full_name": "Demetrius Knight Jr.",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": true,
+          "is_taxi": false,
+          "last_name": "Knight Jr.",
+          "normalized_position": "LB",
+          "number": 44,
+          "player_id": "12617",
+          "position": "LB",
+          "search_full_name": "demetriusknightjr",
+          "status": "Active",
+          "team": "CIN",
+          "value": {
+            "confidence": 70.0,
+            "contender": 73.5,
+            "liquidity": 53.0,
+            "market": 65.5,
+            "player_id": "12617",
+            "rebuild": 68.5,
+            "risk": 24.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 1
+        },
+        {
+          "active": true,
           "age": 27,
           "age_bucket": "prime",
           "depth_chart_order": 1,
@@ -17544,43 +17430,6 @@
             "player_id": "5944",
             "rebuild": 44.5,
             "risk": 48.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 7
-        },
-        {
-          "active": true,
-          "age": 31,
-          "age_bucket": "veteran",
-          "depth_chart_order": 1,
-          "depth_chart_position": "LILB",
-          "fantasy_positions": [
-            "LB"
-          ],
-          "first_name": "Kaden",
-          "full_name": "Kaden Elliss",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": true,
-          "is_taxi": false,
-          "last_name": "Elliss",
-          "normalized_position": "LB",
-          "number": 55,
-          "player_id": "6302",
-          "position": "LB",
-          "search_full_name": "kadenelliss",
-          "status": "Active",
-          "team": "NO",
-          "value": {
-            "confidence": 70.0,
-            "contender": 61.5,
-            "liquidity": 47.8,
-            "market": 53.5,
-            "player_id": "6302",
-            "rebuild": 41.5,
-            "risk": 54.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 7
@@ -17733,6 +17582,43 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 6
+        },
+        {
+          "active": true,
+          "age": 31,
+          "age_bucket": "veteran",
+          "depth_chart_order": 1,
+          "depth_chart_position": "LILB",
+          "fantasy_positions": [
+            "LB"
+          ],
+          "first_name": "Kaden",
+          "full_name": "Kaden Elliss",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Elliss",
+          "normalized_position": "LB",
+          "number": 55,
+          "player_id": "6302",
+          "position": "LB",
+          "search_full_name": "kadenelliss",
+          "status": "Active",
+          "team": "NO",
+          "value": {
+            "confidence": 55.0,
+            "contender": 33.5,
+            "liquidity": 47.8,
+            "market": 33.5,
+            "player_id": "6302",
+            "rebuild": 21.5,
+            "risk": 54.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 7
         }
       ],
       "QB": [
@@ -18666,43 +18552,6 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 3
-        },
-        {
-          "active": true,
-          "age": 27,
-          "age_bucket": "prime",
-          "depth_chart_order": 6,
-          "depth_chart_position": "SWR",
-          "fantasy_positions": [
-            "WR"
-          ],
-          "first_name": "Mitch",
-          "full_name": "Mitch Tinsley",
-          "injury_body_part": null,
-          "injury_notes": null,
-          "injury_status": null,
-          "is_reserve": false,
-          "is_starter": false,
-          "is_taxi": false,
-          "last_name": "Tinsley",
-          "normalized_position": "WR",
-          "number": 82,
-          "player_id": "11068",
-          "position": "WR",
-          "search_full_name": "mitchtinsley",
-          "status": "Active",
-          "team": "CIN",
-          "value": {
-            "confidence": 55.0,
-            "contender": 44.5,
-            "liquidity": 88.0,
-            "market": 44.5,
-            "player_id": "11068",
-            "rebuild": 44.5,
-            "risk": 30.0,
-            "source": "heuristic-v0.2"
-          },
-          "years_exp": 3
         }
       ]
     },
@@ -18749,7 +18598,7 @@
       "11328",
       "13379",
       "5944",
-      "6302",
+      "12617",
       "10927",
       "10878",
       "8392",
@@ -18761,7 +18610,6 @@
       "12470",
       "12547",
       "12630",
-      "13360",
       "13362",
       "13368",
       "13374",
@@ -23777,7 +23625,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 100,
-      "waiver_position": 11,
+      "waiver_position": 10,
       "wins": 6
     },
     "starter_ids": [
@@ -25422,7 +25270,7 @@
         "full_name": "Seth McGowan",
         "injury_body_part": "Hamstring",
         "injury_notes": null,
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": true,
@@ -25436,12 +25284,12 @@
         "team": "IND",
         "value": {
           "confidence": 55.0,
-          "contender": 38.6,
+          "contender": 30.5,
           "liquidity": 85.1,
-          "market": 40.0,
+          "market": 34.0,
           "player_id": "13424",
-          "rebuild": 46.0,
-          "risk": 44.0,
+          "rebuild": 40.0,
+          "risk": 50.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
@@ -27730,7 +27578,7 @@
           "full_name": "Seth McGowan",
           "injury_body_part": "Hamstring",
           "injury_notes": null,
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": true,
@@ -27744,12 +27592,12 @@
           "team": "IND",
           "value": {
             "confidence": 55.0,
-            "contender": 38.6,
+            "contender": 30.5,
             "liquidity": 85.1,
-            "market": 40.0,
+            "market": 34.0,
             "player_id": "13424",
-            "rebuild": 46.0,
-            "risk": 44.0,
+            "rebuild": 40.0,
+            "risk": 50.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 0
@@ -28446,7 +28294,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 100,
-      "waiver_position": 12,
+      "waiver_position": 11,
       "wins": 7
     },
     "starter_ids": [
@@ -28526,6 +28374,7 @@
       "12541",
       "12531",
       "13394",
+      "5061",
       "12499",
       "8339",
       "4177",
@@ -29710,6 +29559,44 @@
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
+      },
+      {
+        "active": true,
+        "age": 29,
+        "age_bucket": "veteran",
+        "depth_chart_order": 1,
+        "depth_chart_position": "ROLB",
+        "fantasy_positions": [
+          "DL",
+          "LB"
+        ],
+        "first_name": "Uchenna",
+        "full_name": "Uchenna Nwosu",
+        "injury_body_part": null,
+        "injury_notes": null,
+        "injury_status": null,
+        "is_reserve": false,
+        "is_starter": false,
+        "is_taxi": false,
+        "last_name": "Nwosu",
+        "normalized_position": "LB",
+        "number": 7,
+        "player_id": "5061",
+        "position": "LB",
+        "search_full_name": "uchennanwosu",
+        "status": "Active",
+        "team": "SEA",
+        "value": {
+          "confidence": 55.0,
+          "contender": 39.5,
+          "liquidity": 49.9,
+          "market": 39.5,
+          "player_id": "5061",
+          "rebuild": 33.5,
+          "risk": 42.0,
+          "source": "heuristic-v0.2"
+        },
+        "years_exp": 8
       },
       {
         "active": true,
@@ -31793,6 +31680,44 @@
             "source": "heuristic-v0.2"
           },
           "years_exp": 7
+        },
+        {
+          "active": true,
+          "age": 29,
+          "age_bucket": "veteran",
+          "depth_chart_order": 1,
+          "depth_chart_position": "ROLB",
+          "fantasy_positions": [
+            "DL",
+            "LB"
+          ],
+          "first_name": "Uchenna",
+          "full_name": "Uchenna Nwosu",
+          "injury_body_part": null,
+          "injury_notes": null,
+          "injury_status": null,
+          "is_reserve": false,
+          "is_starter": false,
+          "is_taxi": false,
+          "last_name": "Nwosu",
+          "normalized_position": "LB",
+          "number": 7,
+          "player_id": "5061",
+          "position": "LB",
+          "search_full_name": "uchennanwosu",
+          "status": "Active",
+          "team": "SEA",
+          "value": {
+            "confidence": 55.0,
+            "contender": 39.5,
+            "liquidity": 49.9,
+            "market": 39.5,
+            "player_id": "5061",
+            "rebuild": 33.5,
+            "risk": 42.0,
+            "source": "heuristic-v0.2"
+          },
+          "years_exp": 8
         }
       ],
       "QB": [
@@ -33418,7 +33343,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 30,
-      "waiver_position": 5,
+      "waiver_position": 12,
       "wins": 10
     },
     "starter_ids": [
@@ -37339,7 +37264,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 87,
-      "waiver_position": 6,
+      "waiver_position": 5,
       "wins": 7
     },
     "starter_ids": [
@@ -46777,7 +46702,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 91,
-      "waiver_position": 10,
+      "waiver_position": 9,
       "wins": 5
     },
     "starter_ids": [
@@ -53150,7 +53075,7 @@
         "injury_body_part": "Shoulder",
         "injury_notes": null,
         "injury_status": "Out",
-        "is_reserve": false,
+        "is_reserve": true,
         "is_starter": false,
         "is_taxi": false,
         "last_name": "Goedert",
@@ -53447,7 +53372,7 @@
         "injury_body_part": null,
         "injury_notes": null,
         "injury_status": null,
-        "is_reserve": true,
+        "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
         "last_name": "Robertson",
@@ -54634,7 +54559,7 @@
           "injury_body_part": null,
           "injury_notes": null,
           "injury_status": null,
-          "is_reserve": true,
+          "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
           "last_name": "Robertson",
@@ -56125,7 +56050,7 @@
           "injury_body_part": "Shoulder",
           "injury_notes": null,
           "injury_status": "Out",
-          "is_reserve": false,
+          "is_reserve": true,
           "is_starter": false,
           "is_taxi": false,
           "last_name": "Goedert",
@@ -56637,7 +56562,7 @@
       "12545",
       "13268",
       "4968",
-      "6896",
+      "5022",
       "7117",
       "8126",
       "8161",
@@ -56656,7 +56581,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 82,
-      "waiver_position": 7,
+      "waiver_position": 6,
       "wins": 10
     },
     "starter_ids": [

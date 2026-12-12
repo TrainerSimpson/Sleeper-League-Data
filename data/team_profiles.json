@@ -281,7 +281,7 @@
     "lineups": {
       "future": {
         "average": 83.3,
-        "bench_value": 1936.2,
+        "bench_value": 1930.2,
         "filled": 24,
         "metric": "rebuild",
         "required": 24,
@@ -459,7 +459,7 @@
       },
       "win_now": {
         "average": 81.0,
-        "bench_value": 1624.4,
+        "bench_value": 1616.3,
         "filled": 24,
         "metric": "contender",
         "required": 24,
@@ -664,7 +664,7 @@
       "RB": {
         "contender_top": 325.3,
         "count": 6,
-        "market": 402.3,
+        "market": 396.3,
         "rebuild_top": 349.3
       },
       "TE": {
@@ -685,7 +685,7 @@
     "scores": {
       "future": 83.3,
       "liquidity": 68.4,
-      "market_total": 3426.3,
+      "market_total": 3420.3,
       "risk": 28.1,
       "win_now": 81.0
     },
@@ -728,15 +728,15 @@
             "season": 2027
           },
           {
-            "is_own_pick": true,
-            "original_roster_id": 1,
+            "is_own_pick": false,
+            "original_roster_id": 10,
             "owner_roster_id": 1,
-            "round": 4,
+            "round": 3,
             "season": 2027
           },
           {
-            "is_own_pick": false,
-            "original_roster_id": 8,
+            "is_own_pick": true,
+            "original_roster_id": 1,
             "owner_roster_id": 1,
             "round": 4,
             "season": 2027
@@ -824,8 +824,8 @@
           "2027": {
             "1": 1,
             "2": 1,
-            "3": 0,
-            "4": 2,
+            "3": 1,
+            "4": 1,
             "5": 1
           },
           "2028": {
@@ -847,8 +847,8 @@
     },
     "lineups": {
       "future": {
-        "average": 80.1,
-        "bench_value": 1776.6,
+        "average": 80.4,
+        "bench_value": 1757.0,
         "filled": 24,
         "metric": "rebuild",
         "required": 24,
@@ -959,8 +959,8 @@
             "slot": "DB"
           },
           {
-            "full_name": "Robert Spears-Jennings",
-            "player_id": "13576",
+            "full_name": "Emmanuel McNeil-Warren",
+            "player_id": "13360",
             "position": "DB",
             "score": 57.4,
             "slot": "DB"
@@ -987,15 +987,15 @@
             "slot": "FLEX"
           },
           {
-            "full_name": "DJ Giddens",
-            "player_id": "12471",
+            "full_name": "Raheim Sanders",
+            "player_id": "12472",
             "position": "RB",
-            "score": 71.5,
+            "score": 79.5,
             "slot": "FLEX"
           },
           {
-            "full_name": "Kaleb Johnson",
-            "player_id": "12504",
+            "full_name": "DJ Giddens",
+            "player_id": "12471",
             "position": "RB",
             "score": 71.5,
             "slot": "FLEX"
@@ -1022,11 +1022,11 @@
             "slot": "IDP_FLEX"
           }
         ],
-        "total": 1922.5
+        "total": 1930.5
       },
       "win_now": {
-        "average": 80.2,
-        "bench_value": 1523.7,
+        "average": 81.0,
+        "bench_value": 1467.8,
         "filled": 24,
         "metric": "contender",
         "required": 24,
@@ -1165,17 +1165,17 @@
             "slot": "FLEX"
           },
           {
+            "full_name": "Raheim Sanders",
+            "player_id": "12472",
+            "position": "RB",
+            "score": 78.5,
+            "slot": "FLEX"
+          },
+          {
             "full_name": "Eli Raridon",
             "player_id": "13421",
             "position": "TE",
             "score": 78.2,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "DJ Giddens",
-            "player_id": "12471",
-            "position": "RB",
-            "score": 59.5,
             "slot": "FLEX"
           },
           {
@@ -1200,15 +1200,15 @@
             "slot": "IDP_FLEX"
           }
         ],
-        "total": 1925.7
+        "total": 1944.7
       }
     },
     "positions": {
       "DB": {
         "contender_top": 253.0,
-        "count": 8,
-        "market": 379.9,
-        "rebuild_top": 238.9
+        "count": 9,
+        "market": 422.3,
+        "rebuild_top": 240.8
       },
       "DL": {
         "contender_top": 283.0,
@@ -1218,8 +1218,8 @@
       },
       "LB": {
         "contender_top": 331.9,
-        "count": 14,
-        "market": 721.4,
+        "count": 13,
+        "market": 675.9,
         "rebuild_top": 332.9
       },
       "QB": {
@@ -1229,10 +1229,10 @@
         "rebuild_top": 325.5
       },
       "RB": {
-        "contender_top": 292.5,
+        "contender_top": 311.5,
         "count": 13,
         "market": 625.3,
-        "rebuild_top": 321.5
+        "rebuild_top": 329.5
       },
       "TE": {
         "contender_top": 223.8,
@@ -1242,19 +1242,19 @@
       },
       "WR": {
         "contender_top": 374.7,
-        "count": 10,
-        "market": 563.3,
+        "count": 9,
+        "market": 527.8,
         "rebuild_top": 379.6
       }
     },
     "power_rank": 2,
     "roster_id": 1,
     "scores": {
-      "future": 80.1,
-      "liquidity": 68.1,
-      "market_total": 3359.1,
-      "risk": 31.2,
-      "win_now": 80.2
+      "future": 80.4,
+      "liquidity": 67.8,
+      "market_total": 3320.5,
+      "risk": 30.7,
+      "win_now": 81.0
     },
     "team_name": "T’s Golden Browns",
     "window": "contender"
@@ -2520,6 +2520,601 @@
     "window": "contender"
   },
   {
+    "display_name": "boonstorm",
+    "draft_capital": {
+      "future_firsts": 3,
+      "future_seconds": 3,
+      "inventory": {
+        "picks": [
+          {
+            "is_own_pick": false,
+            "original_roster_id": 6,
+            "owner_roster_id": 4,
+            "round": 15,
+            "season": 2026
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 10,
+            "owner_roster_id": 4,
+            "round": 21,
+            "season": 2026
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 6,
+            "owner_roster_id": 4,
+            "round": 23,
+            "season": 2026
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 3,
+            "owner_roster_id": 4,
+            "round": 51,
+            "season": 2026
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 10,
+            "owner_roster_id": 4,
+            "round": 52,
+            "season": 2026
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 1,
+            "season": 2027
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 2,
+            "season": 2027
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 3,
+            "season": 2027
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 6,
+            "owner_roster_id": 4,
+            "round": 3,
+            "season": 2027
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 8,
+            "owner_roster_id": 4,
+            "round": 4,
+            "season": 2027
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 1,
+            "season": 2028
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 2,
+            "season": 2028
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 6,
+            "owner_roster_id": 4,
+            "round": 3,
+            "season": 2028
+          },
+          {
+            "is_own_pick": false,
+            "original_roster_id": 1,
+            "owner_roster_id": 4,
+            "round": 4,
+            "season": 2028
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 4,
+            "season": 2028
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 5,
+            "season": 2028
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 1,
+            "season": 2029
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 2,
+            "season": 2029
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 3,
+            "season": 2029
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 4,
+            "season": 2029
+          },
+          {
+            "is_own_pick": true,
+            "original_roster_id": 4,
+            "owner_roster_id": 4,
+            "round": 5,
+            "season": 2029
+          }
+        ],
+        "roster_id": 4,
+        "summary": {
+          "2027": {
+            "1": 1,
+            "2": 1,
+            "3": 2,
+            "4": 1,
+            "5": 0
+          },
+          "2028": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 2,
+            "5": 1
+          },
+          "2029": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          }
+        }
+      }
+    },
+    "lineups": {
+      "future": {
+        "average": 75.4,
+        "bench_value": 1789.8,
+        "filled": 24,
+        "metric": "rebuild",
+        "required": 24,
+        "slots": [
+          {
+            "full_name": "Joe Burrow",
+            "player_id": "6770",
+            "position": "QB",
+            "score": 77.7,
+            "slot": "QB"
+          },
+          {
+            "full_name": "Sam LaPorta",
+            "player_id": "10859",
+            "position": "TE",
+            "score": 87.3,
+            "slot": "TE"
+          },
+          {
+            "full_name": "Woody Marks",
+            "player_id": "12474",
+            "position": "RB",
+            "score": 74.5,
+            "slot": "RB"
+          },
+          {
+            "full_name": "RJ Harvey",
+            "player_id": "12489",
+            "position": "RB",
+            "score": 71.5,
+            "slot": "RB"
+          },
+          {
+            "full_name": "Caleb Douglas",
+            "player_id": "13296",
+            "position": "WR",
+            "score": 94.6,
+            "slot": "WR"
+          },
+          {
+            "full_name": "Pat Bryant",
+            "player_id": "12492",
+            "position": "WR",
+            "score": 91.3,
+            "slot": "WR"
+          },
+          {
+            "full_name": "Nico Collins",
+            "player_id": "7569",
+            "position": "WR",
+            "score": 76.5,
+            "slot": "WR"
+          },
+          {
+            "full_name": "Jalen Redmond",
+            "player_id": "11328",
+            "position": "DL",
+            "score": 67.5,
+            "slot": "DL"
+          },
+          {
+            "full_name": "Peter Woods",
+            "player_id": "13390",
+            "position": "DL",
+            "score": 62.0,
+            "slot": "DL"
+          },
+          {
+            "full_name": "Keldric Faulk",
+            "player_id": "13395",
+            "position": "DL",
+            "score": 60.2,
+            "slot": "DL"
+          },
+          {
+            "full_name": "Josiah Trotter",
+            "player_id": "13379",
+            "position": "LB",
+            "score": 87.2,
+            "slot": "LB"
+          },
+          {
+            "full_name": "Trenton Simpson",
+            "player_id": "10935",
+            "position": "LB",
+            "score": 84.5,
+            "slot": "LB"
+          },
+          {
+            "full_name": "Demetrius Knight Jr.",
+            "player_id": "12617",
+            "position": "LB",
+            "score": 68.5,
+            "slot": "LB"
+          },
+          {
+            "full_name": "Jacob Parrish",
+            "player_id": "12605",
+            "position": "DB",
+            "score": 81.9,
+            "slot": "DB"
+          },
+          {
+            "full_name": "Jordan Battle",
+            "player_id": "10927",
+            "position": "DB",
+            "score": 79.5,
+            "slot": "DB"
+          },
+          {
+            "full_name": "Deonte Banks",
+            "player_id": "10878",
+            "position": "DB",
+            "score": 79.5,
+            "slot": "DB"
+          },
+          {
+            "full_name": "Patrick Mahomes",
+            "player_id": "4046",
+            "position": "QB",
+            "score": 72.9,
+            "slot": "SUPER_FLEX"
+          },
+          {
+            "full_name": "DK Metcalf",
+            "player_id": "5846",
+            "position": "WR",
+            "score": 70.5,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Mason Taylor",
+            "player_id": "12498",
+            "position": "TE",
+            "score": 69.7,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Brian Thomas Jr.",
+            "player_id": "11631",
+            "position": "WR",
+            "score": 66.8,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Oronde Gadsden",
+            "player_id": "12493",
+            "position": "TE",
+            "score": 64.9,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Nick Cross",
+            "player_id": "8392",
+            "position": "DB",
+            "score": 79.5,
+            "slot": "IDP_FLEX"
+          },
+          {
+            "full_name": "Will Lee III",
+            "player_id": "13485",
+            "position": "DB",
+            "score": 75.6,
+            "slot": "IDP_FLEX"
+          },
+          {
+            "full_name": "Derrick Barnes",
+            "player_id": "7726",
+            "position": "LB",
+            "score": 65.5,
+            "slot": "IDP_FLEX"
+          }
+        ],
+        "total": 1809.6
+      },
+      "win_now": {
+        "average": 77.5,
+        "bench_value": 1617.7,
+        "filled": 24,
+        "metric": "contender",
+        "required": 24,
+        "slots": [
+          {
+            "full_name": "Joe Burrow",
+            "player_id": "6770",
+            "position": "QB",
+            "score": 94.7,
+            "slot": "QB"
+          },
+          {
+            "full_name": "Sam LaPorta",
+            "player_id": "10859",
+            "position": "TE",
+            "score": 89.3,
+            "slot": "TE"
+          },
+          {
+            "full_name": "Woody Marks",
+            "player_id": "12474",
+            "position": "RB",
+            "score": 76.5,
+            "slot": "RB"
+          },
+          {
+            "full_name": "RJ Harvey",
+            "player_id": "12489",
+            "position": "RB",
+            "score": 73.5,
+            "slot": "RB"
+          },
+          {
+            "full_name": "Caleb Douglas",
+            "player_id": "13296",
+            "position": "WR",
+            "score": 90.6,
+            "slot": "WR"
+          },
+          {
+            "full_name": "Pat Bryant",
+            "player_id": "12492",
+            "position": "WR",
+            "score": 90.3,
+            "slot": "WR"
+          },
+          {
+            "full_name": "Nico Collins",
+            "player_id": "7569",
+            "position": "WR",
+            "score": 84.5,
+            "slot": "WR"
+          },
+          {
+            "full_name": "Jalen Redmond",
+            "player_id": "11328",
+            "position": "DL",
+            "score": 75.5,
+            "slot": "DL"
+          },
+          {
+            "full_name": "Kingsley Enagbare",
+            "player_id": "8382",
+            "position": "DL",
+            "score": 54.5,
+            "slot": "DL"
+          },
+          {
+            "full_name": "Jadeveon Clowney",
+            "player_id": "1947",
+            "position": "DL",
+            "score": 54.5,
+            "slot": "DL"
+          },
+          {
+            "full_name": "Trenton Simpson",
+            "player_id": "10935",
+            "position": "LB",
+            "score": 86.5,
+            "slot": "LB"
+          },
+          {
+            "full_name": "Josiah Trotter",
+            "player_id": "13379",
+            "position": "LB",
+            "score": 77.2,
+            "slot": "LB"
+          },
+          {
+            "full_name": "Demetrius Knight Jr.",
+            "player_id": "12617",
+            "position": "LB",
+            "score": 73.5,
+            "slot": "LB"
+          },
+          {
+            "full_name": "Jordan Battle",
+            "player_id": "10927",
+            "position": "DB",
+            "score": 81.5,
+            "slot": "DB"
+          },
+          {
+            "full_name": "Deonte Banks",
+            "player_id": "10878",
+            "position": "DB",
+            "score": 81.5,
+            "slot": "DB"
+          },
+          {
+            "full_name": "Nick Cross",
+            "player_id": "8392",
+            "position": "DB",
+            "score": 81.5,
+            "slot": "DB"
+          },
+          {
+            "full_name": "Patrick Mahomes",
+            "player_id": "4046",
+            "position": "QB",
+            "score": 92.9,
+            "slot": "SUPER_FLEX"
+          },
+          {
+            "full_name": "DK Metcalf",
+            "player_id": "5846",
+            "position": "WR",
+            "score": 81.5,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Kyren Williams",
+            "player_id": "8150",
+            "position": "RB",
+            "score": 71.5,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Rhamondre Stevenson",
+            "player_id": "7611",
+            "position": "RB",
+            "score": 64.5,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "D'Andre Swift",
+            "player_id": "6790",
+            "position": "RB",
+            "score": 64.1,
+            "slot": "FLEX"
+          },
+          {
+            "full_name": "Jacob Parrish",
+            "player_id": "12605",
+            "position": "DB",
+            "score": 74.9,
+            "slot": "IDP_FLEX"
+          },
+          {
+            "full_name": "Derrick Barnes",
+            "player_id": "7726",
+            "position": "LB",
+            "score": 73.5,
+            "slot": "IDP_FLEX"
+          },
+          {
+            "full_name": "Will Lee III",
+            "player_id": "13485",
+            "position": "DB",
+            "score": 71.6,
+            "slot": "IDP_FLEX"
+          }
+        ],
+        "total": 1860.1
+      }
+    },
+    "positions": {
+      "DB": {
+        "contender_top": 319.4,
+        "count": 16,
+        "market": 832.3,
+        "rebuild_top": 320.4
+      },
+      "DL": {
+        "contender_top": 233.3,
+        "count": 13,
+        "market": 568.2,
+        "rebuild_top": 248.7
+      },
+      "LB": {
+        "contender_top": 310.7,
+        "count": 10,
+        "market": 475.5,
+        "rebuild_top": 305.7
+      },
+      "QB": {
+        "contender_top": 322.4,
+        "count": 4,
+        "market": 306.4,
+        "rebuild_top": 291.4
+      },
+      "RB": {
+        "contender_top": 286.0,
+        "count": 7,
+        "market": 357.5,
+        "rebuild_top": 260.0
+      },
+      "TE": {
+        "contender_top": 240.4,
+        "count": 4,
+        "market": 232.4,
+        "rebuild_top": 256.4
+      },
+      "WR": {
+        "contender_top": 346.9,
+        "count": 10,
+        "market": 579.1,
+        "rebuild_top": 332.9
+      }
+    },
+    "power_rank": 5,
+    "roster_id": 4,
+    "scores": {
+      "future": 75.4,
+      "liquidity": 62.4,
+      "market_total": 3351.4,
+      "risk": 31.3,
+      "win_now": 77.5
+    },
+    "team_name": "Dirty's Devils",
+    "window": "contender"
+  },
+  {
     "display_name": "TrainerSimpson",
     "draft_capital": {
       "future_firsts": 2,
@@ -3060,7 +3655,7 @@
         "rebuild_top": 326.4
       }
     },
-    "power_rank": 5,
+    "power_rank": 6,
     "roster_id": 3,
     "scores": {
       "future": 75.3,
@@ -3070,601 +3665,6 @@
       "win_now": 77.1
     },
     "team_name": "Springfield Wildcats",
-    "window": "contender"
-  },
-  {
-    "display_name": "boonstorm",
-    "draft_capital": {
-      "future_firsts": 3,
-      "future_seconds": 3,
-      "inventory": {
-        "picks": [
-          {
-            "is_own_pick": false,
-            "original_roster_id": 6,
-            "owner_roster_id": 4,
-            "round": 15,
-            "season": 2026
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 10,
-            "owner_roster_id": 4,
-            "round": 21,
-            "season": 2026
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 6,
-            "owner_roster_id": 4,
-            "round": 23,
-            "season": 2026
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 3,
-            "owner_roster_id": 4,
-            "round": 51,
-            "season": 2026
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 10,
-            "owner_roster_id": 4,
-            "round": 52,
-            "season": 2026
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 1,
-            "season": 2027
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 2,
-            "season": 2027
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 3,
-            "season": 2027
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 6,
-            "owner_roster_id": 4,
-            "round": 3,
-            "season": 2027
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 10,
-            "owner_roster_id": 4,
-            "round": 3,
-            "season": 2027
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 1,
-            "season": 2028
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 2,
-            "season": 2028
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 6,
-            "owner_roster_id": 4,
-            "round": 3,
-            "season": 2028
-          },
-          {
-            "is_own_pick": false,
-            "original_roster_id": 1,
-            "owner_roster_id": 4,
-            "round": 4,
-            "season": 2028
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 4,
-            "season": 2028
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 5,
-            "season": 2028
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 1,
-            "season": 2029
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 2,
-            "season": 2029
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 3,
-            "season": 2029
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 4,
-            "season": 2029
-          },
-          {
-            "is_own_pick": true,
-            "original_roster_id": 4,
-            "owner_roster_id": 4,
-            "round": 5,
-            "season": 2029
-          }
-        ],
-        "roster_id": 4,
-        "summary": {
-          "2027": {
-            "1": 1,
-            "2": 1,
-            "3": 3,
-            "4": 0,
-            "5": 0
-          },
-          "2028": {
-            "1": 1,
-            "2": 1,
-            "3": 1,
-            "4": 2,
-            "5": 1
-          },
-          "2029": {
-            "1": 1,
-            "2": 1,
-            "3": 1,
-            "4": 1,
-            "5": 1
-          }
-        }
-      }
-    },
-    "lineups": {
-      "future": {
-        "average": 75.1,
-        "bench_value": 1849.8,
-        "filled": 24,
-        "metric": "rebuild",
-        "required": 24,
-        "slots": [
-          {
-            "full_name": "Joe Burrow",
-            "player_id": "6770",
-            "position": "QB",
-            "score": 77.7,
-            "slot": "QB"
-          },
-          {
-            "full_name": "Sam LaPorta",
-            "player_id": "10859",
-            "position": "TE",
-            "score": 87.3,
-            "slot": "TE"
-          },
-          {
-            "full_name": "Woody Marks",
-            "player_id": "12474",
-            "position": "RB",
-            "score": 74.5,
-            "slot": "RB"
-          },
-          {
-            "full_name": "RJ Harvey",
-            "player_id": "12489",
-            "position": "RB",
-            "score": 71.5,
-            "slot": "RB"
-          },
-          {
-            "full_name": "Caleb Douglas",
-            "player_id": "13296",
-            "position": "WR",
-            "score": 94.6,
-            "slot": "WR"
-          },
-          {
-            "full_name": "Pat Bryant",
-            "player_id": "12492",
-            "position": "WR",
-            "score": 91.3,
-            "slot": "WR"
-          },
-          {
-            "full_name": "Nico Collins",
-            "player_id": "7569",
-            "position": "WR",
-            "score": 76.5,
-            "slot": "WR"
-          },
-          {
-            "full_name": "Jalen Redmond",
-            "player_id": "11328",
-            "position": "DL",
-            "score": 67.5,
-            "slot": "DL"
-          },
-          {
-            "full_name": "Peter Woods",
-            "player_id": "13390",
-            "position": "DL",
-            "score": 62.0,
-            "slot": "DL"
-          },
-          {
-            "full_name": "Keldric Faulk",
-            "player_id": "13395",
-            "position": "DL",
-            "score": 60.2,
-            "slot": "DL"
-          },
-          {
-            "full_name": "Josiah Trotter",
-            "player_id": "13379",
-            "position": "LB",
-            "score": 87.2,
-            "slot": "LB"
-          },
-          {
-            "full_name": "Trenton Simpson",
-            "player_id": "10935",
-            "position": "LB",
-            "score": 84.5,
-            "slot": "LB"
-          },
-          {
-            "full_name": "Derrick Barnes",
-            "player_id": "7726",
-            "position": "LB",
-            "score": 65.5,
-            "slot": "LB"
-          },
-          {
-            "full_name": "Jacob Parrish",
-            "player_id": "12605",
-            "position": "DB",
-            "score": 81.9,
-            "slot": "DB"
-          },
-          {
-            "full_name": "Jordan Battle",
-            "player_id": "10927",
-            "position": "DB",
-            "score": 79.5,
-            "slot": "DB"
-          },
-          {
-            "full_name": "Deonte Banks",
-            "player_id": "10878",
-            "position": "DB",
-            "score": 79.5,
-            "slot": "DB"
-          },
-          {
-            "full_name": "Patrick Mahomes",
-            "player_id": "4046",
-            "position": "QB",
-            "score": 72.9,
-            "slot": "SUPER_FLEX"
-          },
-          {
-            "full_name": "DK Metcalf",
-            "player_id": "5846",
-            "position": "WR",
-            "score": 70.5,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Mason Taylor",
-            "player_id": "12498",
-            "position": "TE",
-            "score": 69.7,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Brian Thomas Jr.",
-            "player_id": "11631",
-            "position": "WR",
-            "score": 66.8,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Oronde Gadsden",
-            "player_id": "12493",
-            "position": "TE",
-            "score": 64.9,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Nick Cross",
-            "player_id": "8392",
-            "position": "DB",
-            "score": 79.5,
-            "slot": "IDP_FLEX"
-          },
-          {
-            "full_name": "Will Lee III",
-            "player_id": "13485",
-            "position": "DB",
-            "score": 75.6,
-            "slot": "IDP_FLEX"
-          },
-          {
-            "full_name": "Azareye'h Thomas",
-            "player_id": "12601",
-            "position": "DB",
-            "score": 61.9,
-            "slot": "IDP_FLEX"
-          }
-        ],
-        "total": 1803.0
-      },
-      "win_now": {
-        "average": 77.0,
-        "bench_value": 1671.1,
-        "filled": 24,
-        "metric": "contender",
-        "required": 24,
-        "slots": [
-          {
-            "full_name": "Joe Burrow",
-            "player_id": "6770",
-            "position": "QB",
-            "score": 94.7,
-            "slot": "QB"
-          },
-          {
-            "full_name": "Sam LaPorta",
-            "player_id": "10859",
-            "position": "TE",
-            "score": 89.3,
-            "slot": "TE"
-          },
-          {
-            "full_name": "Woody Marks",
-            "player_id": "12474",
-            "position": "RB",
-            "score": 76.5,
-            "slot": "RB"
-          },
-          {
-            "full_name": "RJ Harvey",
-            "player_id": "12489",
-            "position": "RB",
-            "score": 73.5,
-            "slot": "RB"
-          },
-          {
-            "full_name": "Caleb Douglas",
-            "player_id": "13296",
-            "position": "WR",
-            "score": 90.6,
-            "slot": "WR"
-          },
-          {
-            "full_name": "Pat Bryant",
-            "player_id": "12492",
-            "position": "WR",
-            "score": 90.3,
-            "slot": "WR"
-          },
-          {
-            "full_name": "Nico Collins",
-            "player_id": "7569",
-            "position": "WR",
-            "score": 84.5,
-            "slot": "WR"
-          },
-          {
-            "full_name": "Jalen Redmond",
-            "player_id": "11328",
-            "position": "DL",
-            "score": 75.5,
-            "slot": "DL"
-          },
-          {
-            "full_name": "Kingsley Enagbare",
-            "player_id": "8382",
-            "position": "DL",
-            "score": 54.5,
-            "slot": "DL"
-          },
-          {
-            "full_name": "Jadeveon Clowney",
-            "player_id": "1947",
-            "position": "DL",
-            "score": 54.5,
-            "slot": "DL"
-          },
-          {
-            "full_name": "Trenton Simpson",
-            "player_id": "10935",
-            "position": "LB",
-            "score": 86.5,
-            "slot": "LB"
-          },
-          {
-            "full_name": "Josiah Trotter",
-            "player_id": "13379",
-            "position": "LB",
-            "score": 77.2,
-            "slot": "LB"
-          },
-          {
-            "full_name": "Derrick Barnes",
-            "player_id": "7726",
-            "position": "LB",
-            "score": 73.5,
-            "slot": "LB"
-          },
-          {
-            "full_name": "Jordan Battle",
-            "player_id": "10927",
-            "position": "DB",
-            "score": 81.5,
-            "slot": "DB"
-          },
-          {
-            "full_name": "Deonte Banks",
-            "player_id": "10878",
-            "position": "DB",
-            "score": 81.5,
-            "slot": "DB"
-          },
-          {
-            "full_name": "Nick Cross",
-            "player_id": "8392",
-            "position": "DB",
-            "score": 81.5,
-            "slot": "DB"
-          },
-          {
-            "full_name": "Patrick Mahomes",
-            "player_id": "4046",
-            "position": "QB",
-            "score": 92.9,
-            "slot": "SUPER_FLEX"
-          },
-          {
-            "full_name": "DK Metcalf",
-            "player_id": "5846",
-            "position": "WR",
-            "score": 81.5,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Kyren Williams",
-            "player_id": "8150",
-            "position": "RB",
-            "score": 71.5,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Rhamondre Stevenson",
-            "player_id": "7611",
-            "position": "RB",
-            "score": 64.5,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "D'Andre Swift",
-            "player_id": "6790",
-            "position": "RB",
-            "score": 64.1,
-            "slot": "FLEX"
-          },
-          {
-            "full_name": "Jacob Parrish",
-            "player_id": "12605",
-            "position": "DB",
-            "score": 74.9,
-            "slot": "IDP_FLEX"
-          },
-          {
-            "full_name": "Will Lee III",
-            "player_id": "13485",
-            "position": "DB",
-            "score": 71.6,
-            "slot": "IDP_FLEX"
-          },
-          {
-            "full_name": "Kaden Elliss",
-            "player_id": "6302",
-            "position": "LB",
-            "score": 61.5,
-            "slot": "IDP_FLEX"
-          }
-        ],
-        "total": 1848.1
-      }
-    },
-    "positions": {
-      "DB": {
-        "contender_top": 319.4,
-        "count": 17,
-        "market": 874.7,
-        "rebuild_top": 320.4
-      },
-      "DL": {
-        "contender_top": 233.3,
-        "count": 13,
-        "market": 568.2,
-        "rebuild_top": 248.7
-      },
-      "LB": {
-        "contender_top": 298.7,
-        "count": 9,
-        "market": 430.0,
-        "rebuild_top": 281.7
-      },
-      "QB": {
-        "contender_top": 322.4,
-        "count": 4,
-        "market": 306.4,
-        "rebuild_top": 291.4
-      },
-      "RB": {
-        "contender_top": 286.0,
-        "count": 7,
-        "market": 357.5,
-        "rebuild_top": 260.0
-      },
-      "TE": {
-        "contender_top": 240.4,
-        "count": 4,
-        "market": 232.4,
-        "rebuild_top": 256.4
-      },
-      "WR": {
-        "contender_top": 346.9,
-        "count": 11,
-        "market": 623.6,
-        "rebuild_top": 332.9
-      }
-    },
-    "power_rank": 6,
-    "roster_id": 4,
-    "scores": {
-      "future": 75.1,
-      "liquidity": 62.6,
-      "market_total": 3392.8,
-      "risk": 31.4,
-      "win_now": 77.0
-    },
-    "team_name": "Dirty's Devils",
     "window": "contender"
   },
   {
@@ -5475,7 +5475,7 @@
     "lineups": {
       "future": {
         "average": 71.1,
-        "bench_value": 1934.5,
+        "bench_value": 1968.0,
         "filled": 24,
         "metric": "rebuild",
         "required": 24,
@@ -5653,7 +5653,7 @@
       },
       "win_now": {
         "average": 74.0,
-        "bench_value": 1839.0,
+        "bench_value": 1878.5,
         "filled": 24,
         "metric": "contender",
         "required": 24,
@@ -5845,8 +5845,8 @@
       },
       "LB": {
         "contender_top": 265.5,
-        "count": 10,
-        "market": 499.0,
+        "count": 11,
+        "market": 538.5,
         "rebuild_top": 245.7
       },
       "QB": {
@@ -5878,9 +5878,9 @@
     "roster_id": 7,
     "scores": {
       "future": 71.1,
-      "liquidity": 71.5,
-      "market_total": 3477.1,
-      "risk": 34.4,
+      "liquidity": 71.3,
+      "market_total": 3516.6,
+      "risk": 34.5,
       "win_now": 74.0
     },
     "team_name": "Ostalb Highlanders",
