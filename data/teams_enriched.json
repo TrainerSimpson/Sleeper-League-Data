@@ -779,7 +779,7 @@
         "active": true,
         "age": 27,
         "age_bucket": "prime",
-        "depth_chart_order": 8,
+        "depth_chart_order": 7,
         "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
@@ -2224,8 +2224,8 @@
         "active": true,
         "age": 29,
         "age_bucket": "veteran",
-        "depth_chart_order": null,
-        "depth_chart_position": null,
+        "depth_chart_order": 2,
+        "depth_chart_position": "QB",
         "fantasy_positions": [
           "QB"
         ],
@@ -2246,12 +2246,12 @@
         "status": "Active",
         "team": "ATL",
         "value": {
-          "confidence": 35.0,
-          "contender": 67.5,
+          "confidence": 55.0,
+          "contender": 72.5,
           "liquidity": 75.9,
-          "market": 67.5,
+          "market": 72.5,
           "player_id": "5870",
-          "rebuild": 61.5,
+          "rebuild": 66.5,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -3644,8 +3644,8 @@
           "active": true,
           "age": 29,
           "age_bucket": "veteran",
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
           ],
@@ -3666,12 +3666,12 @@
           "status": "Active",
           "team": "ATL",
           "value": {
-            "confidence": 35.0,
-            "contender": 67.5,
+            "confidence": 55.0,
+            "contender": 72.5,
             "liquidity": 75.9,
-            "market": 67.5,
+            "market": 72.5,
             "player_id": "5870",
-            "rebuild": 61.5,
+            "rebuild": 66.5,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -4649,7 +4649,7 @@
           "active": true,
           "age": 27,
           "age_bucket": "prime",
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -9530,9 +9530,9 @@
         ],
         "first_name": "Jeremy",
         "full_name": "Jeremy Chinn",
-        "injury_body_part": null,
+        "injury_body_part": "Back",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Questionable",
         "is_reserve": false,
         "is_starter": true,
         "is_taxi": false,
@@ -9546,12 +9546,12 @@
         "team": "LV",
         "value": {
           "confidence": 70.0,
-          "contender": 65.5,
+          "contender": 60.1,
           "liquidity": 37.0,
-          "market": 57.5,
+          "market": 53.5,
           "player_id": "7016",
-          "rebuild": 54.5,
-          "risk": 36.0,
+          "rebuild": 50.5,
+          "risk": 40.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 6
@@ -11353,9 +11353,9 @@
           ],
           "first_name": "Jeremy",
           "full_name": "Jeremy Chinn",
-          "injury_body_part": null,
+          "injury_body_part": "Back",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Questionable",
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
@@ -11369,12 +11369,12 @@
           "team": "LV",
           "value": {
             "confidence": 70.0,
-            "contender": 65.5,
+            "contender": 60.1,
             "liquidity": 37.0,
-            "market": 57.5,
+            "market": 53.5,
             "player_id": "7016",
-            "rebuild": 54.5,
-            "risk": 36.0,
+            "rebuild": 50.5,
+            "risk": 40.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 6
@@ -14390,7 +14390,7 @@
         "active": true,
         "age": 27,
         "age_bucket": "prime",
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -14413,11 +14413,11 @@
         "team": "HOU",
         "value": {
           "confidence": 55.0,
-          "contender": 38.5,
+          "contender": 35.5,
           "liquidity": 83.0,
-          "market": 38.5,
+          "market": 35.5,
           "player_id": "11199",
-          "rebuild": 33.5,
+          "rebuild": 30.5,
           "risk": 52.0,
           "source": "heuristic-v0.2"
         },
@@ -17960,7 +17960,7 @@
           "active": true,
           "age": 27,
           "age_bucket": "prime",
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -17983,11 +17983,11 @@
           "team": "HOU",
           "value": {
             "confidence": 55.0,
-            "contender": 38.5,
+            "contender": 35.5,
             "liquidity": 83.0,
-            "market": 38.5,
+            "market": 35.5,
             "player_id": "11199",
-            "rebuild": 33.5,
+            "rebuild": 30.5,
             "risk": 52.0,
             "source": "heuristic-v0.2"
           },
@@ -19141,7 +19141,7 @@
         "active": true,
         "age": 24,
         "age_bucket": "young",
-        "depth_chart_order": 6,
+        "depth_chart_order": 9,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -23269,7 +23269,7 @@
           "active": true,
           "age": 24,
           "age_bucket": "young",
-          "depth_chart_order": 6,
+          "depth_chart_order": 9,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -24304,9 +24304,9 @@
         ],
         "first_name": "Dillon",
         "full_name": "Dillon Thieneman",
-        "injury_body_part": null,
+        "injury_body_part": "Concussion",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": true,
         "is_taxi": false,
@@ -24320,12 +24320,12 @@
         "team": "CHI",
         "value": {
           "confidence": 70.0,
-          "contender": 73.4,
+          "contender": 59.9,
           "liquidity": 43.2,
-          "market": 65.4,
+          "market": 55.4,
           "player_id": "13371",
-          "rebuild": 80.4,
-          "risk": 24.0,
+          "rebuild": 70.4,
+          "risk": 34.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 0
@@ -25816,7 +25816,7 @@
         "active": true,
         "age": 22,
         "age_bucket": "young",
-        "depth_chart_order": 6,
+        "depth_chart_order": 7,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -26011,9 +26011,9 @@
           ],
           "first_name": "Dillon",
           "full_name": "Dillon Thieneman",
-          "injury_body_part": null,
+          "injury_body_part": "Concussion",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": true,
           "is_taxi": false,
@@ -26027,12 +26027,12 @@
           "team": "CHI",
           "value": {
             "confidence": 70.0,
-            "contender": 73.4,
+            "contender": 59.9,
             "liquidity": 43.2,
-            "market": 65.4,
+            "market": 55.4,
             "player_id": "13371",
-            "rebuild": 80.4,
-            "risk": 24.0,
+            "rebuild": 70.4,
+            "risk": 34.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 0
@@ -27644,7 +27644,7 @@
           "active": true,
           "age": 22,
           "age_bucket": "young",
-          "depth_chart_order": 6,
+          "depth_chart_order": 7,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -28564,8 +28564,8 @@
         "active": true,
         "age": 27,
         "age_bucket": "prime",
-        "depth_chart_order": null,
-        "depth_chart_position": null,
+        "depth_chart_order": 2,
+        "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
         ],
@@ -28586,12 +28586,12 @@
         "status": "Active",
         "team": "HOU",
         "value": {
-          "confidence": 35.0,
-          "contender": 32.0,
+          "confidence": 55.0,
+          "contender": 37.0,
           "liquidity": 83.0,
-          "market": 32.0,
+          "market": 37.0,
           "player_id": "11588",
-          "rebuild": 27.0,
+          "rebuild": 32.0,
           "risk": 52.0,
           "source": "heuristic-v0.2"
         },
@@ -28601,7 +28601,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 4,
+        "depth_chart_order": 3,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -28624,11 +28624,11 @@
         "team": "CHI",
         "value": {
           "confidence": 55.0,
-          "contender": 42.5,
+          "contender": 45.5,
           "liquidity": 85.1,
-          "market": 42.5,
+          "market": 45.5,
           "player_id": "10235",
-          "rebuild": 48.5,
+          "rebuild": 51.5,
           "risk": 40.0,
           "source": "heuristic-v0.2"
         },
@@ -29163,9 +29163,9 @@
         ],
         "first_name": "Kyler",
         "full_name": "Kyler Gordon",
-        "injury_body_part": null,
+        "injury_body_part": "Hamstring",
         "injury_notes": null,
-        "injury_status": null,
+        "injury_status": "Out",
         "is_reserve": false,
         "is_starter": false,
         "is_taxi": false,
@@ -29179,12 +29179,12 @@
         "team": "CHI",
         "value": {
           "confidence": 55.0,
-          "contender": 40.5,
+          "contender": 27.0,
           "liquidity": 38.0,
-          "market": 40.5,
+          "market": 30.5,
           "player_id": "8365",
-          "rebuild": 40.5,
-          "risk": 30.0,
+          "rebuild": 30.5,
+          "risk": 40.0,
           "source": "heuristic-v0.2"
         },
         "years_exp": 4
@@ -30788,7 +30788,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 8,
+        "depth_chart_order": 7,
         "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
@@ -31131,9 +31131,9 @@
           ],
           "first_name": "Kyler",
           "full_name": "Kyler Gordon",
-          "injury_body_part": null,
+          "injury_body_part": "Hamstring",
           "injury_notes": null,
-          "injury_status": null,
+          "injury_status": "Out",
           "is_reserve": false,
           "is_starter": false,
           "is_taxi": false,
@@ -31147,12 +31147,12 @@
           "team": "CHI",
           "value": {
             "confidence": 55.0,
-            "contender": 40.5,
+            "contender": 27.0,
             "liquidity": 38.0,
-            "market": 40.5,
+            "market": 30.5,
             "player_id": "8365",
-            "rebuild": 40.5,
-            "risk": 30.0,
+            "rebuild": 30.5,
+            "risk": 40.0,
             "source": "heuristic-v0.2"
           },
           "years_exp": 4
@@ -32357,7 +32357,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 4,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -32380,11 +32380,11 @@
           "team": "CHI",
           "value": {
             "confidence": 55.0,
-            "contender": 42.5,
+            "contender": 45.5,
             "liquidity": 85.1,
-            "market": 42.5,
+            "market": 45.5,
             "player_id": "10235",
-            "rebuild": 48.5,
+            "rebuild": 51.5,
             "risk": 40.0,
             "source": "heuristic-v0.2"
           },
@@ -32468,8 +32468,8 @@
           "active": true,
           "age": 27,
           "age_bucket": "prime",
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
           ],
@@ -32490,12 +32490,12 @@
           "status": "Active",
           "team": "HOU",
           "value": {
-            "confidence": 35.0,
-            "contender": 32.0,
+            "confidence": 55.0,
+            "contender": 37.0,
             "liquidity": 83.0,
-            "market": 32.0,
+            "market": 37.0,
             "player_id": "11588",
-            "rebuild": 27.0,
+            "rebuild": 32.0,
             "risk": 52.0,
             "source": "heuristic-v0.2"
           },
@@ -33175,7 +33175,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 8,
+          "depth_chart_order": 7,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -37782,7 +37782,7 @@
         "active": true,
         "age": 22,
         "age_bucket": "young",
-        "depth_chart_order": 5,
+        "depth_chart_order": 4,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -37805,11 +37805,11 @@
         "team": "CLE",
         "value": {
           "confidence": 55.0,
-          "contender": 50.9,
+          "contender": 53.9,
           "liquidity": 93.2,
-          "market": 50.9,
+          "market": 53.9,
           "player_id": "12503",
-          "rebuild": 65.9,
+          "rebuild": 68.9,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -38152,7 +38152,7 @@
         "active": true,
         "age": 27,
         "age_bucket": "prime",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -38175,11 +38175,11 @@
         "team": "CHI",
         "value": {
           "confidence": 55.0,
-          "contender": 13.8,
+          "contender": 10.8,
           "liquidity": 68.0,
-          "market": 21.5,
+          "market": 18.5,
           "player_id": "6826",
-          "rebuild": 21.5,
+          "rebuild": 18.5,
           "risk": 46.0,
           "source": "heuristic-v0.2"
         },
@@ -41395,7 +41395,7 @@
           "active": true,
           "age": 27,
           "age_bucket": "prime",
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -41418,11 +41418,11 @@
           "team": "CHI",
           "value": {
             "confidence": 55.0,
-            "contender": 13.8,
+            "contender": 10.8,
             "liquidity": 68.0,
-            "market": 21.5,
+            "market": 18.5,
             "player_id": "6826",
-            "rebuild": 21.5,
+            "rebuild": 18.5,
             "risk": 46.0,
             "source": "heuristic-v0.2"
           },
@@ -41656,7 +41656,7 @@
           "active": true,
           "age": 22,
           "age_bucket": "young",
-          "depth_chart_order": 5,
+          "depth_chart_order": 4,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -41679,11 +41679,11 @@
           "team": "CLE",
           "value": {
             "confidence": 55.0,
-            "contender": 50.9,
+            "contender": 53.9,
             "liquidity": 93.2,
-            "market": 50.9,
+            "market": 53.9,
             "player_id": "12503",
-            "rebuild": 65.9,
+            "rebuild": 68.9,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -47786,7 +47786,7 @@
         "active": true,
         "age": 29,
         "age_bucket": "veteran",
-        "depth_chart_order": 3,
+        "depth_chart_order": 4,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -47811,7 +47811,7 @@
           "confidence": 55.0,
           "contender": 0.0,
           "liquidity": 80.9,
-          "market": 3.5,
+          "market": 0.5,
           "player_id": "5892",
           "rebuild": 0.0,
           "risk": 86.0,
@@ -51145,7 +51145,7 @@
           "active": true,
           "age": 29,
           "age_bucket": "veteran",
-          "depth_chart_order": 3,
+          "depth_chart_order": 4,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -51170,7 +51170,7 @@
             "confidence": 55.0,
             "contender": 0.0,
             "liquidity": 80.9,
-            "market": 3.5,
+            "market": 0.5,
             "player_id": "5892",
             "rebuild": 0.0,
             "risk": 86.0,
