@@ -631,8 +631,8 @@
         "active": true,
         "age": 28,
         "age_bucket": "prime",
-        "depth_chart_order": 1,
-        "depth_chart_position": "NB",
+        "depth_chart_order": null,
+        "depth_chart_position": "DB",
         "fantasy_positions": [
           "DB"
         ],
@@ -653,12 +653,12 @@
         "status": "Inactive",
         "team": "TEN",
         "value": {
-          "confidence": 55.0,
-          "contender": 7.8,
+          "confidence": 35.0,
+          "contender": 0.0,
           "liquidity": 37.0,
-          "market": 15.5,
+          "market": 7.5,
           "player_id": "8333",
-          "rebuild": 12.5,
+          "rebuild": 4.5,
           "risk": 58.0,
           "source": "heuristic-v0.2"
         },
@@ -1964,7 +1964,7 @@
         "active": true,
         "age": 24,
         "age_bucket": "young",
-        "depth_chart_order": 7,
+        "depth_chart_order": 6,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -2635,8 +2635,8 @@
           "active": true,
           "age": 28,
           "age_bucket": "prime",
-          "depth_chart_order": 1,
-          "depth_chart_position": "NB",
+          "depth_chart_order": null,
+          "depth_chart_position": "DB",
           "fantasy_positions": [
             "DB"
           ],
@@ -2657,12 +2657,12 @@
           "status": "Inactive",
           "team": "TEN",
           "value": {
-            "confidence": 55.0,
-            "contender": 7.8,
+            "confidence": 35.0,
+            "contender": 0.0,
             "liquidity": 37.0,
-            "market": 15.5,
+            "market": 7.5,
             "player_id": "8333",
-            "rebuild": 12.5,
+            "rebuild": 4.5,
             "risk": 58.0,
             "source": "heuristic-v0.2"
           },
@@ -4127,7 +4127,7 @@
           "active": true,
           "age": 24,
           "age_bucket": "young",
-          "depth_chart_order": 7,
+          "depth_chart_order": 6,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -9004,7 +9004,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -9027,11 +9027,11 @@
         "team": "NYJ",
         "value": {
           "confidence": 70.0,
-          "contender": 79.5,
+          "contender": 76.5,
           "liquidity": 85.1,
-          "market": 71.5,
+          "market": 68.5,
           "player_id": "8155",
-          "rebuild": 77.5,
+          "rebuild": 74.5,
           "risk": 40.0,
           "source": "heuristic-v0.2"
         },
@@ -9560,7 +9560,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 2,
+        "depth_chart_order": 4,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -9583,11 +9583,11 @@
         "team": "LV",
         "value": {
           "confidence": 55.0,
-          "contender": 28.6,
+          "contender": 22.6,
           "liquidity": 70.1,
-          "market": 36.3,
+          "market": 30.3,
           "player_id": "9482",
-          "rebuild": 42.3,
+          "rebuild": 36.3,
           "risk": 46.0,
           "source": "heuristic-v0.2"
         },
@@ -10115,7 +10115,7 @@
         "active": true,
         "age": 27,
         "age_bucket": "prime",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -10138,11 +10138,11 @@
         "team": "TB",
         "value": {
           "confidence": 55.0,
-          "contender": 2.8,
+          "contender": 0.0,
           "liquidity": 83.0,
-          "market": 10.5,
+          "market": 7.5,
           "player_id": "7567",
-          "rebuild": 5.5,
+          "rebuild": 2.5,
           "risk": 74.0,
           "source": "heuristic-v0.2"
         },
@@ -10301,7 +10301,7 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -10324,11 +10324,11 @@
         "team": "MIA",
         "value": {
           "confidence": 55.0,
-          "contender": 58.0,
+          "contender": 61.0,
           "liquidity": 87.2,
-          "market": 58.0,
+          "market": 61.0,
           "player_id": "13405",
-          "rebuild": 70.0,
+          "rebuild": 73.0,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -10896,7 +10896,7 @@
         "active": true,
         "age": 26,
         "age_bucket": "prime",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -10919,11 +10919,11 @@
         "team": "CAR",
         "value": {
           "confidence": 70.0,
-          "contender": 87.5,
+          "contender": 90.5,
           "liquidity": 69.0,
-          "market": 79.5,
+          "market": 82.5,
           "player_id": "7694",
-          "rebuild": 82.5,
+          "rebuild": 85.5,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -12618,7 +12618,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12641,11 +12641,11 @@
           "team": "NYJ",
           "value": {
             "confidence": 70.0,
-            "contender": 79.5,
+            "contender": 76.5,
             "liquidity": 85.1,
-            "market": 71.5,
+            "market": 68.5,
             "player_id": "8155",
-            "rebuild": 77.5,
+            "rebuild": 74.5,
             "risk": 40.0,
             "source": "heuristic-v0.2"
           },
@@ -12766,7 +12766,7 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12789,11 +12789,11 @@
           "team": "MIA",
           "value": {
             "confidence": 55.0,
-            "contender": 58.0,
+            "contender": 61.0,
             "liquidity": 87.2,
-            "market": 58.0,
+            "market": 61.0,
             "player_id": "13405",
-            "rebuild": 70.0,
+            "rebuild": 73.0,
             "risk": 34.0,
             "source": "heuristic-v0.2"
           },
@@ -12877,7 +12877,7 @@
           "active": true,
           "age": 27,
           "age_bucket": "prime",
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -12900,11 +12900,11 @@
           "team": "TB",
           "value": {
             "confidence": 55.0,
-            "contender": 2.8,
+            "contender": 0.0,
             "liquidity": 83.0,
-            "market": 10.5,
+            "market": 7.5,
             "player_id": "7567",
-            "rebuild": 5.5,
+            "rebuild": 2.5,
             "risk": 74.0,
             "source": "heuristic-v0.2"
           },
@@ -12953,7 +12953,7 @@
           "active": true,
           "age": 26,
           "age_bucket": "prime",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -12976,11 +12976,11 @@
           "team": "CAR",
           "value": {
             "confidence": 70.0,
-            "contender": 87.5,
+            "contender": 90.5,
             "liquidity": 69.0,
-            "market": 79.5,
+            "market": 82.5,
             "player_id": "7694",
-            "rebuild": 82.5,
+            "rebuild": 85.5,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -13101,7 +13101,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -13124,11 +13124,11 @@
           "team": "LV",
           "value": {
             "confidence": 55.0,
-            "contender": 28.6,
+            "contender": 22.6,
             "liquidity": 70.1,
-            "market": 36.3,
+            "market": 30.3,
             "player_id": "9482",
-            "rebuild": 42.3,
+            "rebuild": 36.3,
             "risk": 46.0,
             "source": "heuristic-v0.2"
           },
@@ -28492,7 +28492,7 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -28515,11 +28515,11 @@
         "team": "MIA",
         "value": {
           "confidence": 55.0,
-          "contender": 64.0,
+          "contender": 61.0,
           "liquidity": 87.2,
-          "market": 64.0,
+          "market": 61.0,
           "player_id": "11643",
-          "rebuild": 76.0,
+          "rebuild": 73.0,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -28789,7 +28789,7 @@
         "age": 24,
         "age_bucket": "young",
         "depth_chart_order": null,
-        "depth_chart_position": null,
+        "depth_chart_position": "LB",
         "fantasy_positions": [
           "LB"
         ],
@@ -29716,7 +29716,7 @@
         "active": true,
         "age": 33,
         "age_bucket": "veteran",
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
@@ -29739,11 +29739,11 @@
         "team": "NE",
         "value": {
           "confidence": 55.0,
-          "contender": 35.5,
+          "contender": 32.5,
           "liquidity": 81.7,
-          "market": 35.5,
+          "market": 32.5,
           "player_id": "4177",
-          "rebuild": 17.5,
+          "rebuild": 14.5,
           "risk": 66.0,
           "source": "heuristic-v0.2"
         },
@@ -29864,7 +29864,7 @@
         "active": true,
         "age": 26,
         "age_bucket": "prime",
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "depth_chart_position": "QB",
         "fantasy_positions": [
           "QB"
@@ -29887,11 +29887,11 @@
         "team": "ATL",
         "value": {
           "confidence": 55.0,
-          "contender": 37.7,
+          "contender": 34.7,
           "liquidity": 79.0,
-          "market": 45.4,
+          "market": 42.4,
           "player_id": "11559",
-          "rebuild": 48.4,
+          "rebuild": 45.4,
           "risk": 46.0,
           "source": "heuristic-v0.2"
         },
@@ -29975,7 +29975,7 @@
         "active": true,
         "age": 24,
         "age_bucket": "young",
-        "depth_chart_order": 9,
+        "depth_chart_order": 11,
         "depth_chart_position": null,
         "fantasy_positions": [
           "WR"
@@ -30309,7 +30309,7 @@
         "active": true,
         "age": 26,
         "age_bucket": "prime",
-        "depth_chart_order": 3,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -30332,11 +30332,11 @@
         "team": "NE",
         "value": {
           "confidence": 55.0,
-          "contender": 53.5,
+          "contender": 56.5,
           "liquidity": 89.0,
-          "market": 53.5,
+          "market": 56.5,
           "player_id": "9501",
-          "rebuild": 56.5,
+          "rebuild": 59.5,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -30494,8 +30494,8 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": null,
-        "depth_chart_position": null,
+        "depth_chart_order": 3,
+        "depth_chart_position": "RILB",
         "fantasy_positions": [
           "LB"
         ],
@@ -30516,12 +30516,12 @@
         "status": "Active",
         "team": "LAC",
         "value": {
-          "confidence": 35.0,
-          "contender": 43.6,
+          "confidence": 55.0,
+          "contender": 45.6,
           "liquidity": 56.2,
-          "market": 43.6,
+          "market": 45.6,
           "player_id": "13607",
-          "rebuild": 55.6,
+          "rebuild": 57.6,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -30827,7 +30827,7 @@
         "active": true,
         "age": 24,
         "age_bucket": "young",
-        "depth_chart_order": 5,
+        "depth_chart_order": 3,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -30850,11 +30850,11 @@
         "team": "TB",
         "value": {
           "confidence": 55.0,
-          "contender": 29.5,
+          "contender": 35.5,
           "liquidity": 86.2,
-          "market": 33.0,
+          "market": 39.0,
           "player_id": "11584",
-          "rebuild": 42.0,
+          "rebuild": 48.0,
           "risk": 44.0,
           "source": "heuristic-v0.2"
         },
@@ -31465,8 +31465,8 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_order": 3,
+          "depth_chart_position": "RILB",
           "fantasy_positions": [
             "LB"
           ],
@@ -31487,12 +31487,12 @@
           "status": "Active",
           "team": "LAC",
           "value": {
-            "confidence": 35.0,
-            "contender": 43.6,
+            "confidence": 55.0,
+            "contender": 45.6,
             "liquidity": 56.2,
-            "market": 43.6,
+            "market": 45.6,
             "player_id": "13607",
-            "rebuild": 55.6,
+            "rebuild": 57.6,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -31503,7 +31503,7 @@
           "age": 24,
           "age_bucket": "young",
           "depth_chart_order": null,
-          "depth_chart_position": null,
+          "depth_chart_position": "LB",
           "fantasy_positions": [
             "LB"
           ],
@@ -31913,7 +31913,7 @@
           "active": true,
           "age": 26,
           "age_bucket": "prime",
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -31936,11 +31936,11 @@
           "team": "ATL",
           "value": {
             "confidence": 55.0,
-            "contender": 37.7,
+            "contender": 34.7,
             "liquidity": 79.0,
-            "market": 45.4,
+            "market": 42.4,
             "player_id": "11559",
-            "rebuild": 48.4,
+            "rebuild": 45.4,
             "risk": 46.0,
             "source": "heuristic-v0.2"
           },
@@ -32174,7 +32174,7 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -32197,11 +32197,11 @@
           "team": "MIA",
           "value": {
             "confidence": 55.0,
-            "contender": 64.0,
+            "contender": 61.0,
             "liquidity": 87.2,
-            "market": 64.0,
+            "market": 61.0,
             "player_id": "11643",
-            "rebuild": 76.0,
+            "rebuild": 73.0,
             "risk": 34.0,
             "source": "heuristic-v0.2"
           },
@@ -32211,7 +32211,7 @@
           "active": true,
           "age": 24,
           "age_bucket": "young",
-          "depth_chart_order": 5,
+          "depth_chart_order": 3,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -32234,11 +32234,11 @@
           "team": "TB",
           "value": {
             "confidence": 55.0,
-            "contender": 29.5,
+            "contender": 35.5,
             "liquidity": 86.2,
-            "market": 33.0,
+            "market": 39.0,
             "player_id": "11584",
-            "rebuild": 42.0,
+            "rebuild": 48.0,
             "risk": 44.0,
             "source": "heuristic-v0.2"
           },
@@ -33103,7 +33103,7 @@
           "active": true,
           "age": 24,
           "age_bucket": "young",
-          "depth_chart_order": 9,
+          "depth_chart_order": 11,
           "depth_chart_position": null,
           "fantasy_positions": [
             "WR"
@@ -33251,7 +33251,7 @@
           "active": true,
           "age": 26,
           "age_bucket": "prime",
-          "depth_chart_order": 3,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -33274,11 +33274,11 @@
           "team": "NE",
           "value": {
             "confidence": 55.0,
-            "contender": 53.5,
+            "contender": 56.5,
             "liquidity": 89.0,
-            "market": 53.5,
+            "market": 56.5,
             "player_id": "9501",
-            "rebuild": 56.5,
+            "rebuild": 59.5,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -33288,7 +33288,7 @@
           "active": true,
           "age": 33,
           "age_bucket": "veteran",
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -33311,11 +33311,11 @@
           "team": "NE",
           "value": {
             "confidence": 55.0,
-            "contender": 35.5,
+            "contender": 32.5,
             "liquidity": 81.7,
-            "market": 35.5,
+            "market": 32.5,
             "player_id": "4177",
-            "rebuild": 17.5,
+            "rebuild": 14.5,
             "risk": 66.0,
             "source": "heuristic-v0.2"
           },
@@ -34158,7 +34158,7 @@
         "active": true,
         "age": 32,
         "age_bucket": "veteran",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "QB",
         "fantasy_positions": [
           "QB"
@@ -34181,11 +34181,11 @@
         "team": "NYG",
         "value": {
           "confidence": 55.0,
-          "contender": 60.1,
+          "contender": 63.1,
           "liquidity": 72.8,
-          "market": 60.1,
+          "market": 63.1,
           "player_id": "2306",
-          "rebuild": 45.1,
+          "rebuild": 48.1,
           "risk": 36.0,
           "source": "heuristic-v0.2"
         },
@@ -34344,7 +34344,7 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 1,
+        "depth_chart_order": 3,
         "depth_chart_position": "QB",
         "fantasy_positions": [
           "QB"
@@ -34367,11 +34367,11 @@
         "team": "NYG",
         "value": {
           "confidence": 70.0,
-          "contender": 81.3,
+          "contender": 75.3,
           "liquidity": 82.2,
-          "market": 76.8,
+          "market": 70.8,
           "player_id": "11565",
-          "rebuild": 88.8,
+          "rebuild": 82.8,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -34715,7 +34715,7 @@
         "active": true,
         "age": 26,
         "age_bucket": "prime",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -34738,11 +34738,11 @@
         "team": "ARI",
         "value": {
           "confidence": 55.0,
-          "contender": 46.5,
+          "contender": 43.5,
           "liquidity": 84.0,
-          "market": 46.5,
+          "market": 43.5,
           "player_id": "8132",
-          "rebuild": 44.5,
+          "rebuild": 41.5,
           "risk": 46.0,
           "source": "heuristic-v0.2"
         },
@@ -36246,7 +36246,7 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 1,
+          "depth_chart_order": 3,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -36269,11 +36269,11 @@
           "team": "NYG",
           "value": {
             "confidence": 70.0,
-            "contender": 81.3,
+            "contender": 75.3,
             "liquidity": 82.2,
-            "market": 76.8,
+            "market": 70.8,
             "player_id": "11565",
-            "rebuild": 88.8,
+            "rebuild": 82.8,
             "risk": 34.0,
             "source": "heuristic-v0.2"
           },
@@ -36320,7 +36320,7 @@
           "active": true,
           "age": 32,
           "age_bucket": "veteran",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -36343,11 +36343,11 @@
           "team": "NYG",
           "value": {
             "confidence": 55.0,
-            "contender": 60.1,
+            "contender": 63.1,
             "liquidity": 72.8,
-            "market": 60.1,
+            "market": 63.1,
             "player_id": "2306",
-            "rebuild": 45.1,
+            "rebuild": 48.1,
             "risk": 36.0,
             "source": "heuristic-v0.2"
           },
@@ -36544,7 +36544,7 @@
           "active": true,
           "age": 26,
           "age_bucket": "prime",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -36567,11 +36567,11 @@
           "team": "ARI",
           "value": {
             "confidence": 55.0,
-            "contender": 46.5,
+            "contender": 43.5,
             "liquidity": 84.0,
-            "market": 46.5,
+            "market": 43.5,
             "player_id": "8132",
-            "rebuild": 44.5,
+            "rebuild": 41.5,
             "risk": 46.0,
             "source": "heuristic-v0.2"
           },
@@ -37747,7 +37747,7 @@
         "active": true,
         "age": 31,
         "age_bucket": "veteran",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "LWR",
         "fantasy_positions": [
           "WR"
@@ -37770,11 +37770,11 @@
         "team": "IND",
         "value": {
           "confidence": 70.0,
-          "contender": 69.5,
+          "contender": 72.5,
           "liquidity": 83.8,
-          "market": 61.5,
+          "market": 64.5,
           "player_id": "3155",
-          "rebuild": 49.5,
+          "rebuild": 52.5,
           "risk": 54.0,
           "source": "heuristic-v0.2"
         },
@@ -37784,7 +37784,7 @@
         "active": true,
         "age": 22,
         "age_bucket": "young",
-        "depth_chart_order": 4,
+        "depth_chart_order": 5,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -37807,11 +37807,11 @@
         "team": "CLE",
         "value": {
           "confidence": 55.0,
-          "contender": 40.4,
+          "contender": 37.4,
           "liquidity": 93.2,
-          "market": 43.9,
+          "market": 40.9,
           "player_id": "12503",
-          "rebuild": 58.9,
+          "rebuild": 55.9,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -38562,7 +38562,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 2,
+        "depth_chart_order": 4,
         "depth_chart_position": "QB",
         "fantasy_positions": [
           "QB"
@@ -38585,11 +38585,11 @@
         "team": "PIT",
         "value": {
           "confidence": 55.0,
-          "contender": 64.7,
+          "contender": 58.7,
           "liquidity": 80.1,
-          "market": 64.7,
+          "market": 58.7,
           "player_id": "12511",
-          "rebuild": 70.7,
+          "rebuild": 64.7,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -39155,7 +39155,7 @@
         "active": true,
         "age": 22,
         "age_bucket": "young",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -39178,11 +39178,11 @@
         "team": "NYJ",
         "value": {
           "confidence": 70.0,
-          "contender": 90.8,
+          "contender": 93.8,
           "liquidity": 88.2,
-          "market": 82.8,
+          "market": 85.8,
           "player_id": "11576",
-          "rebuild": 97.8,
+          "rebuild": 100.0,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -40838,7 +40838,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 2,
+          "depth_chart_order": 4,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -40861,11 +40861,11 @@
           "team": "PIT",
           "value": {
             "confidence": 55.0,
-            "contender": 64.7,
+            "contender": 58.7,
             "liquidity": 80.1,
-            "market": 64.7,
+            "market": 58.7,
             "player_id": "12511",
-            "rebuild": 70.7,
+            "rebuild": 64.7,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -40951,7 +40951,7 @@
           "active": true,
           "age": 22,
           "age_bucket": "young",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -40974,11 +40974,11 @@
           "team": "NYJ",
           "value": {
             "confidence": 70.0,
-            "contender": 90.8,
+            "contender": 93.8,
             "liquidity": 88.2,
-            "market": 82.8,
+            "market": 85.8,
             "player_id": "11576",
-            "rebuild": 97.8,
+            "rebuild": 100.0,
             "risk": 34.0,
             "source": "heuristic-v0.2"
           },
@@ -41621,7 +41621,7 @@
           "active": true,
           "age": 31,
           "age_bucket": "veteran",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -41644,11 +41644,11 @@
           "team": "IND",
           "value": {
             "confidence": 70.0,
-            "contender": 69.5,
+            "contender": 72.5,
             "liquidity": 83.8,
-            "market": 61.5,
+            "market": 64.5,
             "player_id": "3155",
-            "rebuild": 49.5,
+            "rebuild": 52.5,
             "risk": 54.0,
             "source": "heuristic-v0.2"
           },
@@ -41658,7 +41658,7 @@
           "active": true,
           "age": 22,
           "age_bucket": "young",
-          "depth_chart_order": 4,
+          "depth_chart_order": 5,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -41681,11 +41681,11 @@
           "team": "CLE",
           "value": {
             "confidence": 55.0,
-            "contender": 40.4,
+            "contender": 37.4,
             "liquidity": 93.2,
-            "market": 43.9,
+            "market": 40.9,
             "player_id": "12503",
-            "rebuild": 58.9,
+            "rebuild": 55.9,
             "risk": 34.0,
             "source": "heuristic-v0.2"
           },
@@ -42218,7 +42218,7 @@
         "active": true,
         "age": 23,
         "age_bucket": "young",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "RWR",
         "fantasy_positions": [
           "WR"
@@ -42241,11 +42241,11 @@
         "team": "GB",
         "value": {
           "confidence": 70.0,
-          "contender": 89.1,
+          "contender": 92.1,
           "liquidity": 92.2,
-          "market": 81.1,
+          "market": 84.1,
           "player_id": "12501",
-          "rebuild": 93.1,
+          "rebuild": 96.1,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -46315,7 +46315,7 @@
           "active": true,
           "age": 23,
           "age_bucket": "young",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RWR",
           "fantasy_positions": [
             "WR"
@@ -46338,11 +46338,11 @@
           "team": "GB",
           "value": {
             "confidence": 70.0,
-            "contender": 89.1,
+            "contender": 92.1,
             "liquidity": 92.2,
-            "market": 81.1,
+            "market": 84.1,
             "player_id": "12501",
-            "rebuild": 93.1,
+            "rebuild": 96.1,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -47380,7 +47380,7 @@
         "active": true,
         "age": 25,
         "age_bucket": "prime",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "SWR",
         "fantasy_positions": [
           "WR"
@@ -47403,11 +47403,11 @@
         "team": "IND",
         "value": {
           "confidence": 70.0,
-          "contender": 96.0,
+          "contender": 93.0,
           "liquidity": 90.1,
-          "market": 88.0,
+          "market": 85.0,
           "player_id": "11762",
-          "rebuild": 94.0,
+          "rebuild": 91.0,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -48049,7 +48049,7 @@
         "active": true,
         "age": 21,
         "age_bucket": "young",
-        "depth_chart_order": 2,
+        "depth_chart_order": 1,
         "depth_chart_position": "RB",
         "fantasy_positions": [
           "RB"
@@ -48072,11 +48072,11 @@
         "team": "ARI",
         "value": {
           "confidence": 70.0,
-          "contender": 86.6,
+          "contender": 89.6,
           "liquidity": 89.3,
-          "market": 78.6,
+          "market": 81.6,
           "player_id": "13287",
-          "rebuild": 96.6,
+          "rebuild": 99.6,
           "risk": 34.0,
           "source": "heuristic-v0.2"
         },
@@ -49127,7 +49127,7 @@
         "active": true,
         "age": 39,
         "age_bucket": "veteran",
-        "depth_chart_order": 3,
+        "depth_chart_order": 1,
         "depth_chart_position": "QB",
         "fantasy_positions": [
           "QB"
@@ -49150,11 +49150,11 @@
         "team": "ATL",
         "value": {
           "confidence": 55.0,
-          "contender": 44.5,
+          "contender": 50.5,
           "liquidity": 71.7,
-          "market": 44.5,
+          "market": 50.5,
           "player_id": "829",
-          "rebuild": 26.5,
+          "rebuild": 32.5,
           "risk": 78.0,
           "source": "heuristic-v0.2"
         },
@@ -50776,7 +50776,7 @@
           "active": true,
           "age": 39,
           "age_bucket": "veteran",
-          "depth_chart_order": 3,
+          "depth_chart_order": 1,
           "depth_chart_position": "QB",
           "fantasy_positions": [
             "QB"
@@ -50799,11 +50799,11 @@
           "team": "ATL",
           "value": {
             "confidence": 55.0,
-            "contender": 44.5,
+            "contender": 50.5,
             "liquidity": 71.7,
-            "market": 44.5,
+            "market": 50.5,
             "player_id": "829",
-            "rebuild": 26.5,
+            "rebuild": 32.5,
             "risk": 78.0,
             "source": "heuristic-v0.2"
           },
@@ -50852,7 +50852,7 @@
           "active": true,
           "age": 21,
           "age_bucket": "young",
-          "depth_chart_order": 2,
+          "depth_chart_order": 1,
           "depth_chart_position": "RB",
           "fantasy_positions": [
             "RB"
@@ -50875,11 +50875,11 @@
           "team": "ARI",
           "value": {
             "confidence": 70.0,
-            "contender": 86.6,
+            "contender": 89.6,
             "liquidity": 89.3,
-            "market": 78.6,
+            "market": 81.6,
             "player_id": "13287",
-            "rebuild": 96.6,
+            "rebuild": 99.6,
             "risk": 34.0,
             "source": "heuristic-v0.2"
           },
@@ -51559,7 +51559,7 @@
           "active": true,
           "age": 25,
           "age_bucket": "prime",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "SWR",
           "fantasy_positions": [
             "WR"
@@ -51582,11 +51582,11 @@
           "team": "IND",
           "value": {
             "confidence": 70.0,
-            "contender": 96.0,
+            "contender": 93.0,
             "liquidity": 90.1,
-            "market": 88.0,
+            "market": 85.0,
             "player_id": "11762",
-            "rebuild": 94.0,
+            "rebuild": 91.0,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
@@ -52257,7 +52257,7 @@
         "active": true,
         "age": 34,
         "age_bucket": "veteran",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "TE",
         "fantasy_positions": [
           "TE"
@@ -52280,11 +52280,11 @@
         "team": "CAR",
         "value": {
           "confidence": 55.0,
-          "contender": 18.0,
+          "contender": 15.0,
           "liquidity": 61.7,
-          "market": 21.5,
+          "market": 18.5,
           "player_id": "2505",
-          "rebuild": 3.5,
+          "rebuild": 0.5,
           "risk": 76.0,
           "source": "heuristic-v0.2"
         },
@@ -53701,7 +53701,7 @@
         "active": true,
         "age": 27,
         "age_bucket": "prime",
-        "depth_chart_order": 1,
+        "depth_chart_order": 2,
         "depth_chart_position": "LWR",
         "fantasy_positions": [
           "WR"
@@ -53724,11 +53724,11 @@
         "team": "GB",
         "value": {
           "confidence": 70.0,
-          "contender": 84.5,
+          "contender": 81.5,
           "liquidity": 88.0,
-          "market": 76.5,
+          "market": 73.5,
           "player_id": "8167",
-          "rebuild": 76.5,
+          "rebuild": 73.5,
           "risk": 30.0,
           "source": "heuristic-v0.2"
         },
@@ -54145,7 +54145,7 @@
         "active": true,
         "age": 24,
         "age_bucket": "young",
-        "depth_chart_order": 2,
+        "depth_chart_order": 3,
         "depth_chart_position": "LWR",
         "fantasy_positions": [
           "WR"
@@ -54168,11 +54168,11 @@
         "team": "LAR",
         "value": {
           "confidence": 55.0,
-          "contender": 60.8,
+          "contender": 57.8,
           "liquidity": 91.2,
-          "market": 60.8,
+          "market": 57.8,
           "player_id": "13270",
-          "rebuild": 69.8,
+          "rebuild": 66.8,
           "risk": 24.0,
           "source": "heuristic-v0.2"
         },
@@ -56379,7 +56379,7 @@
           "active": true,
           "age": 34,
           "age_bucket": "veteran",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "TE",
           "fantasy_positions": [
             "TE"
@@ -56402,11 +56402,11 @@
           "team": "CAR",
           "value": {
             "confidence": 55.0,
-            "contender": 18.0,
+            "contender": 15.0,
             "liquidity": 61.7,
-            "market": 21.5,
+            "market": 18.5,
             "player_id": "2505",
-            "rebuild": 3.5,
+            "rebuild": 0.5,
             "risk": 76.0,
             "source": "heuristic-v0.2"
           },
@@ -56529,7 +56529,7 @@
           "active": true,
           "age": 27,
           "age_bucket": "prime",
-          "depth_chart_order": 1,
+          "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -56552,11 +56552,11 @@
           "team": "GB",
           "value": {
             "confidence": 70.0,
-            "contender": 84.5,
+            "contender": 81.5,
             "liquidity": 88.0,
-            "market": 76.5,
+            "market": 73.5,
             "player_id": "8167",
-            "rebuild": 76.5,
+            "rebuild": 73.5,
             "risk": 30.0,
             "source": "heuristic-v0.2"
           },
@@ -56751,7 +56751,7 @@
           "active": true,
           "age": 24,
           "age_bucket": "young",
-          "depth_chart_order": 2,
+          "depth_chart_order": 3,
           "depth_chart_position": "LWR",
           "fantasy_positions": [
             "WR"
@@ -56774,11 +56774,11 @@
           "team": "LAR",
           "value": {
             "confidence": 55.0,
-            "contender": 60.8,
+            "contender": 57.8,
             "liquidity": 91.2,
-            "market": 60.8,
+            "market": 57.8,
             "player_id": "13270",
-            "rebuild": 69.8,
+            "rebuild": 66.8,
             "risk": 24.0,
             "source": "heuristic-v0.2"
           },
